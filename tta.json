@@ -1,8 +1,8 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "29/11/26 10:27:35 IST",
-    "Total_Matches": 77,
+    "Last update": "29/11/26 10:33:24 IST",
+    "Total_Matches": 80,
     "Live_Data": [
         {
             "Id": "1",
@@ -160,23 +160,6 @@
         {
             "Id": "10",
             "Category": "American Football",
-            "Event_Name": "Utah State vs Texas State",
-            "League_Name": "CFB",
-            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/11200/image",
-            "Stream_Name": "CFB SERVER",
-            "Team_A": "Utah State",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Texas State",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "29/11/2026; 08:00:00 IST",
-            "End_Time": "29/11/2026; 11:30:00 IST",
-            "UTC_Start": "2026/11/29 02:30:00 +0000",
-            "UTC_End": "2026/11/29 06:00:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/61370/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "11",
-            "Category": "American Football",
             "Event_Name": "Houston vs Baylor",
             "League_Name": "CFB",
             "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/11200/image",
@@ -192,24 +175,24 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/61371/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "12",
-            "Category": "Hockey",
-            "Event_Name": "Los Angeles Kings vs Anaheim Ducks",
-            "League_Name": "NHL",
-            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/234/image",
-            "Stream_Name": "NHL SERVER",
-            "Team_A": "Los Angeles Kings",
+            "Id": "11",
+            "Category": "American Football",
+            "Event_Name": "Utah State vs Texas State",
+            "League_Name": "CFB",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/11200/image",
+            "Stream_Name": "CFB SERVER",
+            "Team_A": "Utah State",
             "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Anaheim Ducks",
+            "Team_B": "Texas State",
             "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "29/11/2026; 07:30:00 IST",
-            "End_Time": "29/11/2026; 10:00:00 IST",
-            "UTC_Start": "2026/11/29 02:00:00 +0000",
-            "UTC_End": "2026/11/29 04:30:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/61366/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+            "Start_Time": "29/11/2026; 08:00:00 IST",
+            "End_Time": "29/11/2026; 11:30:00 IST",
+            "UTC_Start": "2026/11/29 02:30:00 +0000",
+            "UTC_End": "2026/11/29 06:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/61370/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "13",
+            "Id": "12",
             "Category": "American Football",
             "Event_Name": "UNLV vs Nevada",
             "League_Name": "CFB",
@@ -226,7 +209,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/61363/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "14",
+            "Id": "13",
             "Category": "American Football",
             "Event_Name": "Grizzlies vs Incarnate Word",
             "League_Name": "CFB",
@@ -243,7 +226,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/61372/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "15",
+            "Id": "14",
             "Category": "CWFC",
             "Event_Name": "Cage Warriors 215",
             "League_Name": "CWFC",
@@ -260,7 +243,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/61273/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "16",
+            "Id": "15",
             "Category": "Serie A",
             "Event_Name": "Udinese vs Fiorentina",
             "League_Name": "Serie A",
@@ -277,7 +260,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8385568632/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "17",
+            "Id": "16",
             "Category": "Premier League",
             "Event_Name": "Everton vs Liverpool FC",
             "League_Name": "Premier League",
@@ -294,7 +277,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8392259680/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "18",
+            "Id": "17",
             "Category": "LaLiga",
             "Event_Name": "Valencia vs Osasuna",
             "League_Name": "LaLiga",
@@ -311,7 +294,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8399335336/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "19",
+            "Id": "18",
             "Category": "Ligue 1",
             "Event_Name": "Auxerre vs Olympique de Marseille",
             "League_Name": "Ligue 1",
@@ -328,7 +311,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8399340992/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "20",
+            "Id": "19",
             "Category": "Serie A",
             "Event_Name": "Sassuolo vs SSC Napoli",
             "League_Name": "Serie A",
@@ -345,24 +328,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8385557320/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "21",
-            "Category": "Premier League",
-            "Event_Name": "Crystal Palace vs Hull City",
-            "League_Name": "Premier League",
-            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/17/image",
-            "Stream_Name": "PREMIER LEAGUE SERVER",
-            "Team_A": "Crystal Palace",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Hull City",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "29/11/2026; 19:35:00 IST",
-            "End_Time": "29/11/2026; 22:35:00 IST",
-            "UTC_Start": "2026/11/29 14:05:00 +0000",
-            "UTC_End": "2026/11/29 17:05:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8392254024/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "22",
+            "Id": "20",
             "Category": "Premier League",
             "Event_Name": "Sunderland vs Tottenham Hotspur",
             "League_Name": "Premier League",
@@ -379,24 +345,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8392293616/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "23",
-            "Category": "Premier League",
-            "Event_Name": "Brighton &amp; Hove Albion vs Newcastle United",
-            "League_Name": "Premier League",
-            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/17/image",
-            "Stream_Name": "PREMIER LEAGUE SERVER",
-            "Team_A": "Brighton &amp; Hove Albion",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Newcastle United",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "29/11/2026; 19:35:00 IST",
-            "End_Time": "29/11/2026; 22:35:00 IST",
-            "UTC_Start": "2026/11/29 14:05:00 +0000",
-            "UTC_End": "2026/11/29 17:05:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8392248368/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "24",
+            "Id": "21",
             "Category": "Premier League",
             "Event_Name": "Fulham vs Bournemouth",
             "League_Name": "Premier League",
@@ -413,7 +362,41 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8392265336/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "25",
+            "Id": "22",
+            "Category": "Premier League",
+            "Event_Name": "Brighton &amp; Hove Albion vs Newcastle United",
+            "League_Name": "Premier League",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/17/image",
+            "Stream_Name": "PREMIER LEAGUE SERVER",
+            "Team_A": "Brighton &amp; Hove Albion",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Newcastle United",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "29/11/2026; 19:35:00 IST",
+            "End_Time": "29/11/2026; 22:35:00 IST",
+            "UTC_Start": "2026/11/29 14:05:00 +0000",
+            "UTC_End": "2026/11/29 17:05:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8392248368/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "23",
+            "Category": "Premier League",
+            "Event_Name": "Crystal Palace vs Hull City",
+            "League_Name": "Premier League",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/17/image",
+            "Stream_Name": "PREMIER LEAGUE SERVER",
+            "Team_A": "Crystal Palace",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Hull City",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "29/11/2026; 19:35:00 IST",
+            "End_Time": "29/11/2026; 22:35:00 IST",
+            "UTC_Start": "2026/11/29 14:05:00 +0000",
+            "UTC_End": "2026/11/29 17:05:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8392254024/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "24",
             "Category": "Bundesliga",
             "Event_Name": "SC Freiburg vs RB Leipzig",
             "League_Name": "Bundesliga",
@@ -430,7 +413,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8385608224/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "26",
+            "Id": "25",
             "Category": "FIBA EuroBasket Qual.",
             "Event_Name": "Great Britain vs Switzerland",
             "League_Name": "FIBA EuroBasket Qual.",
@@ -447,7 +430,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/61381/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "27",
+            "Id": "26",
             "Category": "LaLiga",
             "Event_Name": "Deportivo de A Coruña vs FC Barcelona",
             "League_Name": "LaLiga",
@@ -464,7 +447,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8399290088/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "28",
+            "Id": "27",
             "Category": "FIBA World Cup Qualification, Europe",
             "Event_Name": "Georgia vs Portugal",
             "League_Name": "FIBA World Cup Qualification, Europe",
@@ -481,7 +464,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/7718788448/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "29",
+            "Id": "28",
             "Category": "FIBA World Cup Qualification, Europe",
             "Event_Name": "Türkiye vs Iceland",
             "League_Name": "FIBA World Cup Qualification, Europe",
@@ -498,7 +481,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/7718816728/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "30",
+            "Id": "29",
             "Category": "FIBA EuroBasket Qual.",
             "Event_Name": "Romania vs Denmark",
             "League_Name": "FIBA EuroBasket Qual.",
@@ -515,7 +498,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9335878440/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "31",
+            "Id": "30",
             "Category": "Premier League",
             "Event_Name": "Arsenal vs Manchester City",
             "League_Name": "Premier League",
@@ -530,6 +513,23 @@
             "UTC_Start": "2026/11/29 16:30:00 +0000",
             "UTC_End": "2026/11/29 19:30:00 +0000",
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8392242712/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "31",
+            "Category": "FIBA World Cup Qualification, Europe",
+            "Event_Name": "Ukraine vs Montenegro",
+            "League_Name": "FIBA World Cup Qualification, Europe",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "FIBA WORLD CUP QUALIFICATION, EUROPE SERVER",
+            "Team_A": "Ukraine",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Montenegro",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "29/11/2026; 22:00:00 IST",
+            "End_Time": "30/11/2026; 01:00:00 IST",
+            "UTC_Start": "2026/11/29 16:30:00 +0000",
+            "UTC_End": "2026/11/29 19:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/7718799760/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
             "Id": "32",
@@ -550,23 +550,6 @@
         },
         {
             "Id": "33",
-            "Category": "FIBA World Cup Qualification, Europe",
-            "Event_Name": "Ukraine vs Montenegro",
-            "League_Name": "FIBA World Cup Qualification, Europe",
-            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Stream_Name": "FIBA WORLD CUP QUALIFICATION, EUROPE SERVER",
-            "Team_A": "Ukraine",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Montenegro",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "29/11/2026; 22:00:00 IST",
-            "End_Time": "30/11/2026; 01:00:00 IST",
-            "UTC_Start": "2026/11/29 16:30:00 +0000",
-            "UTC_End": "2026/11/29 19:30:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/7718799760/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "34",
             "Category": "FIBA EuroBasket Qual.",
             "Event_Name": "Czechia vs Belgium",
             "League_Name": "FIBA EuroBasket Qual.",
@@ -583,41 +566,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9335895408/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "35",
-            "Category": "FIBA World Cup Qualification, Europe",
-            "Event_Name": "Spain vs Greece",
-            "League_Name": "FIBA World Cup Qualification, Europe",
-            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Stream_Name": "FIBA WORLD CUP QUALIFICATION, EUROPE SERVER",
-            "Team_A": "Spain",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Greece",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "29/11/2026; 22:30:00 IST",
-            "End_Time": "30/11/2026; 01:30:00 IST",
-            "UTC_Start": "2026/11/29 17:00:00 +0000",
-            "UTC_End": "2026/11/29 20:00:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/7718794104/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "36",
-            "Category": "FIBA EuroBasket Qual.",
-            "Event_Name": "Austria vs Cyprus",
-            "League_Name": "FIBA EuroBasket Qual.",
-            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Stream_Name": "FIBA EUROBASKET QUAL. SERVER",
-            "Team_A": "Austria",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Cyprus",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "29/11/2026; 22:30:00 IST",
-            "End_Time": "30/11/2026; 01:30:00 IST",
-            "UTC_Start": "2026/11/29 17:00:00 +0000",
-            "UTC_End": "2026/11/29 20:00:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9335889752/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "37",
+            "Id": "34",
             "Category": "Serie A",
             "Event_Name": "AS Roma vs Monza",
             "League_Name": "Serie A",
@@ -634,7 +583,24 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8385523384/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "38",
+            "Id": "35",
+            "Category": "FIBA EuroBasket Qual.",
+            "Event_Name": "Austria vs Cyprus",
+            "League_Name": "FIBA EuroBasket Qual.",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "FIBA EUROBASKET QUAL. SERVER",
+            "Team_A": "Austria",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Cyprus",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "29/11/2026; 22:30:00 IST",
+            "End_Time": "30/11/2026; 01:30:00 IST",
+            "UTC_Start": "2026/11/29 17:00:00 +0000",
+            "UTC_End": "2026/11/29 20:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9335889752/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "36",
             "Category": "FIBA World Cup Qualification, Europe",
             "Event_Name": "Bosnia &amp; Herzegovina vs Lithuania",
             "League_Name": "FIBA World Cup Qualification, Europe",
@@ -651,7 +617,24 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/7718805416/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "39",
+            "Id": "37",
+            "Category": "FIBA World Cup Qualification, Europe",
+            "Event_Name": "Spain vs Greece",
+            "League_Name": "FIBA World Cup Qualification, Europe",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "FIBA WORLD CUP QUALIFICATION, EUROPE SERVER",
+            "Team_A": "Spain",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Greece",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "29/11/2026; 22:30:00 IST",
+            "End_Time": "30/11/2026; 01:30:00 IST",
+            "UTC_Start": "2026/11/29 17:00:00 +0000",
+            "UTC_End": "2026/11/29 20:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/7718794104/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "38",
             "Category": "LaLiga",
             "Event_Name": "Celta Vigo vs Villarreal",
             "League_Name": "LaLiga",
@@ -668,24 +651,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8399284432/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "40",
-            "Category": "American Football",
-            "Event_Name": "Houston Texans vs Baltimore Ravens",
-            "League_Name": "NFL",
-            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/9464/image",
-            "Stream_Name": "NFL SERVER",
-            "Team_A": "Houston Texans",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Baltimore Ravens",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "29/11/2026; 23:30:00 IST",
-            "End_Time": "30/11/2026; 03:00:00 IST",
-            "UTC_Start": "2026/11/29 18:00:00 +0000",
-            "UTC_End": "2026/11/29 21:30:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8706410888/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "41",
+            "Id": "39",
             "Category": "American Football",
             "Event_Name": "Minnesota Vikings vs Atlanta Falcons",
             "League_Name": "NFL",
@@ -702,7 +668,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8706427856/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "42",
+            "Id": "40",
             "Category": "American Football",
             "Event_Name": "Miami Dolphins vs New York Jets",
             "League_Name": "NFL",
@@ -717,6 +683,40 @@
             "UTC_Start": "2026/11/29 18:00:00 +0000",
             "UTC_End": "2026/11/29 21:30:00 +0000",
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8706422200/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "41",
+            "Category": "American Football",
+            "Event_Name": "Indianapolis Colts vs New York Giants",
+            "League_Name": "NFL",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/9464/image",
+            "Stream_Name": "NFL SERVER",
+            "Team_A": "Indianapolis Colts",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "New York Giants",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "29/11/2026; 23:30:00 IST",
+            "End_Time": "30/11/2026; 03:00:00 IST",
+            "UTC_Start": "2026/11/29 18:00:00 +0000",
+            "UTC_End": "2026/11/29 21:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8706416544/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "42",
+            "Category": "American Football",
+            "Event_Name": "Houston Texans vs Baltimore Ravens",
+            "League_Name": "NFL",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/9464/image",
+            "Stream_Name": "NFL SERVER",
+            "Team_A": "Houston Texans",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Baltimore Ravens",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "29/11/2026; 23:30:00 IST",
+            "End_Time": "30/11/2026; 03:00:00 IST",
+            "UTC_Start": "2026/11/29 18:00:00 +0000",
+            "UTC_End": "2026/11/29 21:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8706410888/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
             "Id": "43",
@@ -754,20 +754,20 @@
         },
         {
             "Id": "45",
-            "Category": "American Football",
-            "Event_Name": "Indianapolis Colts vs New York Giants",
-            "League_Name": "NFL",
-            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/9464/image",
-            "Stream_Name": "NFL SERVER",
-            "Team_A": "Indianapolis Colts",
+            "Category": "FIBA World Cup Qualification, Europe",
+            "Event_Name": "Serbia vs Italy",
+            "League_Name": "FIBA World Cup Qualification, Europe",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "FIBA WORLD CUP QUALIFICATION, EUROPE SERVER",
+            "Team_A": "Serbia",
             "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "New York Giants",
+            "Team_B": "Italy",
             "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
             "Start_Time": "29/11/2026; 23:30:00 IST",
-            "End_Time": "30/11/2026; 03:00:00 IST",
+            "End_Time": "30/11/2026; 02:30:00 IST",
             "UTC_Start": "2026/11/29 18:00:00 +0000",
-            "UTC_End": "2026/11/29 21:30:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8706416544/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+            "UTC_End": "2026/11/29 21:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/7718811072/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
             "Id": "46",
@@ -805,23 +805,6 @@
         },
         {
             "Id": "48",
-            "Category": "FIBA World Cup Qualification, Europe",
-            "Event_Name": "Serbia vs Italy",
-            "League_Name": "FIBA World Cup Qualification, Europe",
-            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Stream_Name": "FIBA WORLD CUP QUALIFICATION, EUROPE SERVER",
-            "Team_A": "Serbia",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Italy",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "29/11/2026; 23:30:00 IST",
-            "End_Time": "30/11/2026; 02:30:00 IST",
-            "UTC_Start": "2026/11/29 18:00:00 +0000",
-            "UTC_End": "2026/11/29 21:00:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/7718811072/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "49",
             "Category": "NCAA Men",
             "Event_Name": "UIC Flames vs Canisius Golden Griffins",
             "League_Name": "NCAA Men",
@@ -838,7 +821,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338146496/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "50",
+            "Id": "49",
             "Category": "Bundesliga",
             "Event_Name": "Borussia Dortmund vs Bayer 04 Leverkusen",
             "League_Name": "Bundesliga",
@@ -855,41 +838,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8385596912/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "51",
-            "Category": "NCAA Men",
-            "Event_Name": "South Carolina Upstate Spartans vs West Georgia Wolves",
-            "League_Name": "NCAA Men",
-            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Stream_Name": "NCAA MEN SERVER",
-            "Team_A": "South Carolina Upstate Spartans",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "West Georgia Wolves",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "30/11/2026; 00:30:00 IST",
-            "End_Time": "30/11/2026; 03:30:00 IST",
-            "UTC_Start": "2026/11/29 19:00:00 +0000",
-            "UTC_End": "2026/11/29 22:00:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338197400/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "52",
-            "Category": "NCAA Men",
-            "Event_Name": "Sacred Heart Pioneers vs NJIT Highlanders",
-            "League_Name": "NCAA Men",
-            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Stream_Name": "NCAA MEN SERVER",
-            "Team_A": "Sacred Heart Pioneers",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "NJIT Highlanders",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "30/11/2026; 00:30:00 IST",
-            "End_Time": "30/11/2026; 03:30:00 IST",
-            "UTC_Start": "2026/11/29 19:00:00 +0000",
-            "UTC_End": "2026/11/29 22:00:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338191744/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "53",
+            "Id": "50",
             "Category": "NCAA Men",
             "Event_Name": "Tulsa Golden Hurricane vs IUPUI Jaguars",
             "League_Name": "NCAA Men",
@@ -906,7 +855,75 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338208712/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
+            "Id": "51",
+            "Category": "NCAA Men",
+            "Event_Name": "Tulane Green Wave vs Louisiana-Monroe Warhawks",
+            "League_Name": "NCAA Men",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "NCAA MEN SERVER",
+            "Team_A": "Tulane Green Wave",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Louisiana-Monroe Warhawks",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "30/11/2026; 00:30:00 IST",
+            "End_Time": "30/11/2026; 03:30:00 IST",
+            "UTC_Start": "2026/11/29 19:00:00 +0000",
+            "UTC_End": "2026/11/29 22:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338203056/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "52",
+            "Category": "NCAA Men",
+            "Event_Name": "South Carolina Upstate Spartans vs West Georgia Wolves",
+            "League_Name": "NCAA Men",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "NCAA MEN SERVER",
+            "Team_A": "South Carolina Upstate Spartans",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "West Georgia Wolves",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "30/11/2026; 00:30:00 IST",
+            "End_Time": "30/11/2026; 03:30:00 IST",
+            "UTC_Start": "2026/11/29 19:00:00 +0000",
+            "UTC_End": "2026/11/29 22:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338197400/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "53",
+            "Category": "NCAA Men",
+            "Event_Name": "Sacred Heart Pioneers vs NJIT Highlanders",
+            "League_Name": "NCAA Men",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "NCAA MEN SERVER",
+            "Team_A": "Sacred Heart Pioneers",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "NJIT Highlanders",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "30/11/2026; 00:30:00 IST",
+            "End_Time": "30/11/2026; 03:30:00 IST",
+            "UTC_Start": "2026/11/29 19:00:00 +0000",
+            "UTC_End": "2026/11/29 22:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338191744/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
             "Id": "54",
+            "Category": "NCAA Men",
+            "Event_Name": "New Mexico Lobos vs Utah State Aggies",
+            "League_Name": "NCAA Men",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "NCAA MEN SERVER",
+            "Team_A": "New Mexico Lobos",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Utah State Aggies",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "30/11/2026; 00:30:00 IST",
+            "End_Time": "30/11/2026; 03:30:00 IST",
+            "UTC_Start": "2026/11/29 19:00:00 +0000",
+            "UTC_End": "2026/11/29 22:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338180432/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "55",
             "Category": "NCAA Men",
             "Event_Name": "Wisconsin Green Bay Phoenix vs North Dakota Fighting Sioux",
             "League_Name": "NCAA Men",
@@ -923,7 +940,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338214368/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "55",
+            "Id": "56",
             "Category": "NCAA Men",
             "Event_Name": "Yale Bulldogs vs Quinnipiac Bobcats",
             "League_Name": "NCAA Men",
@@ -938,23 +955,6 @@
             "UTC_Start": "2026/11/29 19:00:00 +0000",
             "UTC_End": "2026/11/29 22:00:00 +0000",
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338220024/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "56",
-            "Category": "NCAA Men",
-            "Event_Name": "New Mexico Lobos vs Utah State Aggies",
-            "League_Name": "NCAA Men",
-            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Stream_Name": "NCAA MEN SERVER",
-            "Team_A": "New Mexico Lobos",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Utah State Aggies",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "30/11/2026; 00:30:00 IST",
-            "End_Time": "30/11/2026; 03:30:00 IST",
-            "UTC_Start": "2026/11/29 19:00:00 +0000",
-            "UTC_End": "2026/11/29 22:00:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338180432/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
             "Id": "57",
@@ -992,23 +992,6 @@
         },
         {
             "Id": "59",
-            "Category": "NCAA Women",
-            "Event_Name": "Clemson Tigers vs Elon Phoenix",
-            "League_Name": "NCAA Women",
-            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Stream_Name": "NCAA WOMEN SERVER",
-            "Team_A": "Clemson Tigers",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Elon Phoenix",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "30/11/2026; 00:30:00 IST",
-            "End_Time": "30/11/2026; 03:30:00 IST",
-            "UTC_Start": "2026/11/29 19:00:00 +0000",
-            "UTC_End": "2026/11/29 22:00:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338700784/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "60",
             "Category": "NCAA Men",
             "Event_Name": "Arkansas State Red Wolves vs Rice Owls",
             "League_Name": "NCAA Men",
@@ -1025,21 +1008,38 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338152152/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "61",
-            "Category": "NCAA Men",
-            "Event_Name": "Florida Atlantic Owls vs Davidson Wildcats",
-            "League_Name": "NCAA Men",
+            "Id": "60",
+            "Category": "NCAA Women",
+            "Event_Name": "Clemson Tigers vs Elon Phoenix",
+            "League_Name": "NCAA Women",
             "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Stream_Name": "NCAA MEN SERVER",
-            "Team_A": "Florida Atlantic Owls",
+            "Stream_Name": "NCAA WOMEN SERVER",
+            "Team_A": "Clemson Tigers",
             "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Davidson Wildcats",
+            "Team_B": "Elon Phoenix",
             "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
             "Start_Time": "30/11/2026; 00:30:00 IST",
             "End_Time": "30/11/2026; 03:30:00 IST",
             "UTC_Start": "2026/11/29 19:00:00 +0000",
             "UTC_End": "2026/11/29 22:00:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338169120/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338700784/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "61",
+            "Category": "Hockey",
+            "Event_Name": "Chicago Blackhawks vs Minnesota Wild",
+            "League_Name": "NHL",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/234/image",
+            "Stream_Name": "NHL SERVER",
+            "Team_A": "Chicago Blackhawks",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Minnesota Wild",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "30/11/2026; 00:30:00 IST",
+            "End_Time": "30/11/2026; 03:00:00 IST",
+            "UTC_Start": "2026/11/29 19:00:00 +0000",
+            "UTC_End": "2026/11/29 21:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8601791856/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
             "Id": "62",
@@ -1078,19 +1078,19 @@
         {
             "Id": "64",
             "Category": "NCAA Men",
-            "Event_Name": "Oregon State Beavers vs Wisconsin-Milwaukee Panthers",
+            "Event_Name": "Florida Atlantic Owls vs Davidson Wildcats",
             "League_Name": "NCAA Men",
             "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
             "Stream_Name": "NCAA MEN SERVER",
-            "Team_A": "Oregon State Beavers",
+            "Team_A": "Florida Atlantic Owls",
             "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Wisconsin-Milwaukee Panthers",
+            "Team_B": "Davidson Wildcats",
             "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "30/11/2026; 01:00:00 IST",
-            "End_Time": "30/11/2026; 04:00:00 IST",
-            "UTC_Start": "2026/11/29 19:30:00 +0000",
-            "UTC_End": "2026/11/29 22:30:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338186088/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+            "Start_Time": "30/11/2026; 00:30:00 IST",
+            "End_Time": "30/11/2026; 03:30:00 IST",
+            "UTC_Start": "2026/11/29 19:00:00 +0000",
+            "UTC_End": "2026/11/29 22:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338169120/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
             "Id": "65",
@@ -1111,23 +1111,40 @@
         },
         {
             "Id": "66",
-            "Category": "NCAA Women",
-            "Event_Name": "Ole Miss Rebels vs Memphis Tigers",
-            "League_Name": "NCAA Women",
+            "Category": "NCAA Men",
+            "Event_Name": "Oregon State Beavers vs Wisconsin-Milwaukee Panthers",
+            "League_Name": "NCAA Men",
             "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Stream_Name": "NCAA WOMEN SERVER",
-            "Team_A": "Ole Miss Rebels",
+            "Stream_Name": "NCAA MEN SERVER",
+            "Team_A": "Oregon State Beavers",
             "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Memphis Tigers",
+            "Team_B": "Wisconsin-Milwaukee Panthers",
             "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "30/11/2026; 01:30:00 IST",
-            "End_Time": "30/11/2026; 04:30:00 IST",
-            "UTC_Start": "2026/11/29 20:00:00 +0000",
-            "UTC_End": "2026/11/29 23:00:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338785624/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+            "Start_Time": "30/11/2026; 01:00:00 IST",
+            "End_Time": "30/11/2026; 04:00:00 IST",
+            "UTC_Start": "2026/11/29 19:30:00 +0000",
+            "UTC_End": "2026/11/29 22:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338186088/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
             "Id": "67",
+            "Category": "Serie A",
+            "Event_Name": "Como vs Juventus",
+            "League_Name": "Serie A",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/23/image",
+            "Stream_Name": "SERIE A SERVER",
+            "Team_A": "Como",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Juventus",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "30/11/2026; 01:15:00 IST",
+            "End_Time": "30/11/2026; 04:15:00 IST",
+            "UTC_Start": "2026/11/29 19:45:00 +0000",
+            "UTC_End": "2026/11/29 22:45:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8385534696/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "68",
             "Category": "NCAA Men",
             "Event_Name": "Charlotte 49ers vs Western Carolina Catamounts",
             "League_Name": "NCAA Men",
@@ -1144,7 +1161,41 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338236992/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "68",
+            "Id": "69",
+            "Category": "NCAA Women",
+            "Event_Name": "Ole Miss Rebels vs Memphis Tigers",
+            "League_Name": "NCAA Women",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "NCAA WOMEN SERVER",
+            "Team_A": "Ole Miss Rebels",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Memphis Tigers",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "30/11/2026; 01:30:00 IST",
+            "End_Time": "30/11/2026; 04:30:00 IST",
+            "UTC_Start": "2026/11/29 20:00:00 +0000",
+            "UTC_End": "2026/11/29 23:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338785624/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "70",
+            "Category": "LaLiga",
+            "Event_Name": "Real Sociedad vs Sevilla",
+            "League_Name": "LaLiga",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/8/image",
+            "Stream_Name": "LALIGA SERVER",
+            "Team_A": "Real Sociedad",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Sevilla",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "30/11/2026; 01:30:00 IST",
+            "End_Time": "30/11/2026; 04:30:00 IST",
+            "UTC_Start": "2026/11/29 20:00:00 +0000",
+            "UTC_End": "2026/11/29 23:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8399329680/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "71",
             "Category": "NCAA Men",
             "Event_Name": "Florida State Seminoles vs West Florida Argonauts",
             "League_Name": "NCAA Men",
@@ -1161,7 +1212,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338242648/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "69",
+            "Id": "72",
             "Category": "NCAA Men",
             "Event_Name": "Longwood Lancers vs Maryland Eastern Shore Hawks",
             "League_Name": "NCAA Men",
@@ -1178,7 +1229,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338248304/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "70",
+            "Id": "73",
             "Category": "NCAA Men",
             "Event_Name": "Oklahoma State Cowboys vs Tennessee State Tigers",
             "League_Name": "NCAA Men",
@@ -1195,7 +1246,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338253960/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "71",
+            "Id": "74",
             "Category": "NCAA Women",
             "Event_Name": "Arkansas Razorbacks vs Louisiana Tech Bulldogs",
             "League_Name": "NCAA Women",
@@ -1212,7 +1263,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338768656/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "72",
+            "Id": "75",
             "Category": "NCAA Men",
             "Event_Name": "Saint Louis Billikens vs South Florida Bulls",
             "League_Name": "NCAA Men",
@@ -1229,7 +1280,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338265272/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "73",
+            "Id": "76",
             "Category": "NCAA Men",
             "Event_Name": "SIU Edwardsville Cougars vs Texas San Antonio Roadrunners",
             "League_Name": "NCAA Men",
@@ -1246,7 +1297,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338304864/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "74",
+            "Id": "77",
             "Category": "FIBA World Cup Qualification, Americas",
             "Event_Name": "Argentina vs Canada",
             "League_Name": "FIBA World Cup Qualification, Americas",
@@ -1263,7 +1314,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9335861472/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "75",
+            "Id": "78",
             "Category": "NCAA Women",
             "Event_Name": "UCLA Bruins vs Pennsylvania Quakers",
             "League_Name": "NCAA Women",
@@ -1280,7 +1331,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9338864808/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "76",
+            "Id": "79",
             "Category": "FIBA World Cup Qualification, Americas",
             "Event_Name": "Panama vs Bahamas",
             "League_Name": "FIBA World Cup Qualification, Americas",
@@ -1297,7 +1348,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9335867128/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "77",
+            "Id": "80",
             "Category": "FIBA World Cup Qualification, Americas",
             "Event_Name": "Puerto Rico vs Uruguay",
             "League_Name": "FIBA World Cup Qualification, Americas",
