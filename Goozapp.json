@@ -1,11 +1,19 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "30/11/26 23:51:49 IST",
+    "Last update": "01/12/26 00:02:14 IST",
     "Total_Matches": 35,
     "Live_Data": [
         {
             "Id": "1",
+            "Rivels": "Germany vs Poland",
+            "Team A": "Germany",
+            "Team B": "Poland",
+            "Title": "FIBA World Cup Qualification, Europe (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/61519/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "2",
             "Rivels": "Nashville Predators vs Ottawa Senators",
             "Team A": "Nashville Predators",
             "Team B": "Ottawa Senators",
@@ -13,20 +21,12 @@
             "Link": "https://chatgpt.hereisman.net/playlist/61518/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "2",
+            "Id": "3",
             "Rivels": "Lecce vs Atalanta",
             "Team A": "Lecce",
             "Team B": "Atalanta",
             "Title": "Serie A (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/61517/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "3",
-            "Rivels": "Texas A&amp;M-Corpus Christi Islanders vs Southwestern Adventist Knights",
-            "Team A": "Texas A&amp;M-Corpus Christi Islanders",
-            "Team B": "Southwestern Adventist Knights",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/61515/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "4",
@@ -38,19 +38,19 @@
         },
         {
             "Id": "5",
+            "Rivels": "Texas A&amp;M-Corpus Christi Islanders vs Southwestern Adventist Knights",
+            "Team A": "Texas A&amp;M-Corpus Christi Islanders",
+            "Team B": "Southwestern Adventist Knights",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/61515/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "6",
             "Rivels": "Finland vs Estonia",
             "Team A": "Finland",
             "Team B": "Estonia",
             "Title": "FIBA World Cup Qualification, Europe (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/61514/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "6",
-            "Rivels": "Germany vs Poland",
-            "Team A": "Germany",
-            "Team B": "Poland",
-            "Title": "FIBA World Cup Qualification, Europe (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/61519/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "7",
@@ -118,11 +118,11 @@
         },
         {
             "Id": "15",
-            "Rivels": "Loyola Maryland Greyhounds vs Hartwick Hawks",
-            "Team A": "Loyola Maryland Greyhounds",
-            "Team B": "Hartwick Hawks",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9418535224/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Rivels": "Detroit Pistons vs Denver Nuggets",
+            "Team A": "Detroit Pistons",
+            "Team B": "Denver Nuggets",
+            "Title": "NBA (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9417992248/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "16",
@@ -142,22 +142,6 @@
         },
         {
             "Id": "18",
-            "Rivels": "Detroit Pistons vs Denver Nuggets",
-            "Team A": "Detroit Pistons",
-            "Team B": "Denver Nuggets",
-            "Title": "NBA (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9417992248/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "19",
-            "Rivels": "Kennesaw State Owls vs Florida A&amp;M Rattlers",
-            "Team A": "Kennesaw State Owls",
-            "Team B": "Florida A&amp;M Rattlers",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9418620064/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "20",
             "Rivels": "Charlotte Hornets vs Washington Wizards",
             "Team A": "Charlotte Hornets",
             "Team B": "Washington Wizards",
@@ -165,12 +149,28 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9417986592/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
+            "Id": "19",
+            "Rivels": "Loyola Maryland Greyhounds vs Hartwick Hawks",
+            "Team A": "Loyola Maryland Greyhounds",
+            "Team B": "Hartwick Hawks",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9418535224/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "20",
+            "Rivels": "Kennesaw State Owls vs Florida A&amp;M Rattlers",
+            "Team A": "Kennesaw State Owls",
+            "Team B": "Florida A&amp;M Rattlers",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9418620064/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
             "Id": "21",
-            "Rivels": "Houston Rockets vs Los Angeles Lakers",
-            "Team A": "Houston Rockets",
-            "Team B": "Los Angeles Lakers",
-            "Title": "NBA (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9418003560/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Rivels": "Wichita State Shockers vs Southeast Missouri State",
+            "Team A": "Wichita State Shockers",
+            "Team B": "Southeast Missouri State",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9418625720/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "22",
@@ -190,11 +190,11 @@
         },
         {
             "Id": "24",
-            "Rivels": "Wichita State Shockers vs Southeast Missouri State",
-            "Team A": "Wichita State Shockers",
-            "Team B": "Southeast Missouri State",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9418625720/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Rivels": "Houston Rockets vs Los Angeles Lakers",
+            "Team A": "Houston Rockets",
+            "Team B": "Los Angeles Lakers",
+            "Title": "NBA (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9418003560/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "25",
