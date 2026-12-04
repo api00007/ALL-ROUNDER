@@ -1,8 +1,8 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "04/12/26 11:05:53 IST",
-    "Total_Matches": 5,
+    "Last update": "04/12/26 11:16:02 IST",
+    "Total_Matches": 3,
     "Live_Data": [
         {
             "Id": "1",
@@ -23,40 +23,6 @@
         },
         {
             "Id": "2",
-            "Category": "NCAA Men",
-            "Event_Name": "California San Diego Tritons vs California Baptist Lancers",
-            "League_Name": "NCAA Men",
-            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Stream_Name": "NCAA MEN SERVER",
-            "Team_A": "California San Diego Tritons",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "California Baptist Lancers",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "04/12/2026; 09:00:00 IST",
-            "End_Time": "04/12/2026; 12:00:00 IST",
-            "UTC_Start": "2026/12/04 03:30:00 +0000",
-            "UTC_End": "2026/12/04 06:30:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/61782/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "3",
-            "Category": "Hockey",
-            "Event_Name": "Seattle Kraken vs Dallas Stars",
-            "League_Name": "NHL",
-            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/234/image",
-            "Stream_Name": "NHL SERVER",
-            "Team_A": "Seattle Kraken",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Dallas Stars",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "04/12/2026; 08:30:00 IST",
-            "End_Time": "04/12/2026; 11:00:00 IST",
-            "UTC_Start": "2026/12/04 03:00:00 +0000",
-            "UTC_End": "2026/12/04 05:30:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/61773/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "4",
             "Category": "Hockey",
             "Event_Name": "Los Angeles Kings vs Minnesota Wild",
             "League_Name": "NHL",
@@ -73,7 +39,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/61776/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "5",
+            "Id": "3",
             "Category": "Hockey",
             "Event_Name": "Vegas Golden Knights vs Utah Mammoth",
             "League_Name": "NHL",
