@@ -1,7 +1,25 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "04/12/26 12:25:44 IST",
-    "Total_Matches": 0,
-    "Live_Data": []
+    "Last update": "04/12/26 12:35:44 IST",
+    "Total_Matches": 1,
+    "Live_Data": [
+        {
+            "Id": "1",
+            "Category": "NCAA Men",
+            "Event_Name": "Tennessee State Tigers vs Grambling St Tigers",
+            "League_Name": "NCAA Men",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "NCAA MEN SERVER",
+            "Team_A": "Tennessee State Tigers",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Grambling St Tigers",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "05/12/2026; 03:30:00 IST",
+            "End_Time": "05/12/2026; 06:30:00 IST",
+            "UTC_Start": "2026/12/04 22:00:00 +0000",
+            "UTC_End": "2026/12/05 01:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9427160624/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        }
+    ]
 }
