@@ -1,8 +1,8 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "07/12/26 08:25:51 IST",
-    "Total_Matches": 10,
+    "Last update": "07/12/26 08:35:58 IST",
+    "Total_Matches": 11,
     "Live_Data": [
         {
             "Id": "1",
@@ -159,20 +159,37 @@
         },
         {
             "Id": "10",
-            "Category": "NCAA Men",
-            "Event_Name": "California Golden Bears vs Vanderbilt Commodores",
-            "League_Name": "NCAA Men",
-            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Stream_Name": "NCAA MEN SERVER",
-            "Team_A": "California Golden Bears",
+            "Category": "Serie A",
+            "Event_Name": "Venezia vs Sassuolo",
+            "League_Name": "Serie A",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/23/image",
+            "Stream_Name": "SERIE A SERVER",
+            "Team_A": "Venezia",
             "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Vanderbilt Commodores",
+            "Team_B": "Sassuolo",
             "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "07/12/2026; 06:30:00 IST",
-            "End_Time": "07/12/2026; 09:30:00 IST",
-            "UTC_Start": "2026/12/07 01:00:00 +0000",
-            "UTC_End": "2026/12/07 04:00:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/62067/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+            "Start_Time": "07/12/2026; 23:00:00 IST",
+            "End_Time": "08/12/2026; 02:00:00 IST",
+            "UTC_Start": "2026/12/07 17:30:00 +0000",
+            "UTC_End": "2026/12/07 20:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8408509368/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "11",
+            "Category": "Hockey",
+            "Event_Name": "New York Islanders vs Colorado Avalanche",
+            "League_Name": "NHL",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/234/image",
+            "Stream_Name": "NHL SERVER",
+            "Team_A": "New York Islanders",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Colorado Avalanche",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "07/12/2026; 23:30:00 IST",
+            "End_Time": "08/12/2026; 02:00:00 IST",
+            "UTC_Start": "2026/12/07 18:00:00 +0000",
+            "UTC_End": "2026/12/07 20:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8608381096/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         }
     ]
 }
