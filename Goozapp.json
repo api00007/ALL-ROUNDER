@@ -1,19 +1,27 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "08/12/26 03:42:07 IST",
-    "Total_Matches": 37,
+    "Last update": "08/12/26 04:41:56 IST",
+    "Total_Matches": 41,
     "Live_Data": [
         {
             "Id": "1",
+            "Rivels": "ManningCast",
+            "Team A": "ManningCast",
+            "Team B": "ManningCast",
+            "Title": "NFL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/60850/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "2",
             "Rivels": "Seattle Seahawks vs Dallas Cowboys",
             "Team A": "Seattle Seahawks",
             "Team B": "Dallas Cowboys",
             "Title": "NFL (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/8706535320/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Link": "https://chatgpt.hereisman.net/playlist/62106/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "2",
+            "Id": "3",
             "Rivels": "Chicago Bulls vs Brooklyn Nets",
             "Team A": "Chicago Bulls",
             "Team B": "Brooklyn Nets",
@@ -21,7 +29,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9512679344/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "3",
+            "Id": "4",
             "Rivels": "New Orleans Pelicans vs Golden State Warriors",
             "Team A": "New Orleans Pelicans",
             "Team B": "Golden State Warriors",
@@ -29,7 +37,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9512685000/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "4",
+            "Id": "5",
             "Rivels": "Monday Night Raw",
             "Team A": "Monday Night Raw",
             "Team B": "Monday Night Raw",
@@ -37,7 +45,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/58315/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "5",
+            "Id": "6",
             "Rivels": "Toronto Raptors vs Charlotte Hornets",
             "Team A": "Toronto Raptors",
             "Team B": "Charlotte Hornets",
@@ -45,15 +53,31 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9512673688/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "6",
+            "Id": "7",
             "Rivels": "Indiana Pacers vs Miami Heat",
             "Team A": "Indiana Pacers",
             "Team B": "Miami Heat",
             "Title": "NBA (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9512668032/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Link": "https://chatgpt.hereisman.net/playlist/62105/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "7",
+            "Id": "8",
+            "Rivels": "Indiana Pacers vs Miami Heat",
+            "Team A": "Indiana Pacers",
+            "Team B": "Miami Heat",
+            "Title": "NBA (S-2)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62086/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "9",
+            "Rivels": "Indiana Pacers vs Miami Heat",
+            "Team A": "Indiana Pacers",
+            "Team B": "Miami Heat",
+            "Title": "NBA (S-3)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62096/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "10",
             "Rivels": "NFL Network",
             "Team A": "NFL Network",
             "Team B": "NFL Network",
@@ -61,39 +85,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/54923/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "8",
-            "Rivels": "Sevilla vs Málaga CF",
-            "Team A": "Sevilla",
-            "Team B": "Málaga CF",
-            "Title": "LaLiga (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/62081/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "9",
-            "Rivels": "New York Islanders vs Colorado Avalanche",
-            "Team A": "New York Islanders",
-            "Team B": "Colorado Avalanche",
-            "Title": "NHL (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/62079/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "10",
-            "Rivels": "UMBC Retrievers vs Coppin State Eagles",
-            "Team A": "UMBC Retrievers",
-            "Team B": "Coppin State Eagles",
-            "Title": "NCAA Women (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/62083/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
             "Id": "11",
-            "Rivels": "Navy Midshipmen vs George Mason Patriots",
-            "Team A": "Navy Midshipmen",
-            "Team B": "George Mason Patriots",
-            "Title": "NCAA Women (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/62084/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "12",
             "Rivels": "Rhode Island Rams vs Providence Friars",
             "Team A": "Rhode Island Rams",
             "Team B": "Providence Friars",
@@ -101,135 +93,175 @@
             "Link": "https://chatgpt.hereisman.net/playlist/62082/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
+            "Id": "12",
+            "Rivels": "Navy Midshipmen vs George Mason Patriots",
+            "Team A": "Navy Midshipmen",
+            "Team B": "George Mason Patriots",
+            "Title": "NCAA Women (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62084/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
             "Id": "13",
             "Rivels": "Virginia Military Keydets vs Christendom Crusaders",
             "Team A": "Virginia Military Keydets",
             "Team B": "Christendom Crusaders",
             "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438483936/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Link": "https://chatgpt.hereisman.net/playlist/62085/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "14",
-            "Rivels": "Southeastern Louisiana Lions vs Houston Baptist Huskies",
-            "Team A": "Southeastern Louisiana Lions",
-            "Team B": "Houston Baptist Huskies",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438585744/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Rivels": "UMBC Retrievers vs Coppin State Eagles",
+            "Team A": "UMBC Retrievers",
+            "Team B": "Coppin State Eagles",
+            "Title": "NCAA Women (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62083/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "15",
+            "Rivels": "New York Islanders vs Colorado Avalanche",
+            "Team A": "New York Islanders",
+            "Team B": "Colorado Avalanche",
+            "Title": "NHL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62079/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "16",
             "Rivels": "Mississippi State Bulldogs vs Alabama A&amp;M Bulldogs",
             "Team A": "Mississippi State Bulldogs",
             "Team B": "Alabama A&amp;M Bulldogs",
             "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438574432/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "16",
-            "Rivels": "Lamar Cardinals vs Texas A&amp;M–Commerce Lions",
-            "Team A": "Lamar Cardinals",
-            "Team B": "Texas A&amp;M–Commerce Lions",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438568776/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Link": "https://chatgpt.hereisman.net/playlist/62100/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "17",
-            "Rivels": "Lafayette College Leopards vs Pennsylvania Quakers",
-            "Team A": "Lafayette College Leopards",
-            "Team B": "Pennsylvania Quakers",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438563120/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "18",
-            "Rivels": "Iowa Hawkeyes vs Indiana Hoosiers",
-            "Team A": "Iowa Hawkeyes",
-            "Team B": "Indiana Hoosiers",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438557464/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "19",
-            "Rivels": "Fordham Rams vs Fairleigh Dickinson Knights",
-            "Team A": "Fordham Rams",
-            "Team B": "Fairleigh Dickinson Knights",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438551808/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "20",
-            "Rivels": "Charleston Southern Buccaneers vs Warren Wilson Owls",
-            "Team A": "Charleston Southern Buccaneers",
-            "Team B": "Warren Wilson Owls",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438489592/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "21",
-            "Rivels": "Tampa Bay Lightning vs Columbus Blue Jackets",
-            "Team A": "Tampa Bay Lightning",
-            "Team B": "Columbus Blue Jackets",
-            "Title": "NHL (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/8608392408/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "22",
             "Rivels": "New York Rangers vs New Jersey Devils",
             "Team A": "New York Rangers",
             "Team B": "New Jersey Devils",
             "Title": "NHL (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/8608386752/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Link": "https://chatgpt.hereisman.net/playlist/62089/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "23",
-            "Rivels": "Seton Hall Pirates vs NJIT Highlanders",
-            "Team A": "Seton Hall Pirates",
-            "Team B": "NJIT Highlanders",
+            "Id": "18",
+            "Rivels": "New York Rangers vs New Jersey Devils",
+            "Team A": "New York Rangers",
+            "Team B": "New Jersey Devils",
+            "Title": "NHL (S-2)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62090/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "19",
+            "Rivels": "New York Rangers vs New Jersey Devils",
+            "Team A": "New York Rangers",
+            "Team B": "New Jersey Devils",
+            "Title": "NHL (S-3)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62091/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "20",
+            "Rivels": "Lamar Cardinals vs Texas A&amp;M–Commerce Lions",
+            "Team A": "Lamar Cardinals",
+            "Team B": "Texas A&amp;M–Commerce Lions",
             "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438580088/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Link": "https://chatgpt.hereisman.net/playlist/62093/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "24",
-            "Rivels": "Maryland Terrapins vs Lehigh Mountain Hawks",
-            "Team A": "Maryland Terrapins",
-            "Team B": "Lehigh Mountain Hawks",
-            "Title": "NCAA Women (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438715832/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "25",
-            "Rivels": "Michigan Wolverines vs Kent State Golden Flashes",
-            "Team A": "Michigan Wolverines",
-            "Team B": "Kent State Golden Flashes",
-            "Title": "NCAA Women (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438721488/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "26",
-            "Rivels": "VCU Rams vs North Carolina Central Eagles",
-            "Team A": "VCU Rams",
-            "Team B": "North Carolina Central Eagles",
+            "Id": "21",
+            "Rivels": "Lafayette College Leopards vs Pennsylvania Quakers",
+            "Team A": "Lafayette College Leopards",
+            "Team B": "Pennsylvania Quakers",
             "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438591400/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Link": "https://chatgpt.hereisman.net/playlist/62095/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "27",
+            "Id": "22",
             "Rivels": "Stetson Hatters vs Fort Lauderdale Eagles",
             "Team A": "Stetson Hatters",
             "Team B": "Fort Lauderdale Eagles",
             "Title": "NCAA Women (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438659272/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Link": "https://chatgpt.hereisman.net/playlist/62104/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "28",
+            "Id": "23",
+            "Rivels": "VCU Rams vs North Carolina Central Eagles",
+            "Team A": "VCU Rams",
+            "Team B": "North Carolina Central Eagles",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62102/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "24",
             "Rivels": "Houston Baptist Huskies vs Princeton Tigers",
             "Team A": "Houston Baptist Huskies",
             "Team B": "Princeton Tigers",
             "Title": "NCAA Women (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438710176/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Link": "https://chatgpt.hereisman.net/playlist/62087/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "25",
+            "Rivels": "Maryland Terrapins vs Lehigh Mountain Hawks",
+            "Team A": "Maryland Terrapins",
+            "Team B": "Lehigh Mountain Hawks",
+            "Title": "NCAA Women (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62097/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "26",
+            "Rivels": "Michigan Wolverines vs Kent State Golden Flashes",
+            "Team A": "Michigan Wolverines",
+            "Team B": "Kent State Golden Flashes",
+            "Title": "NCAA Women (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62101/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "27",
+            "Rivels": "Iowa Hawkeyes vs Indiana Hoosiers",
+            "Team A": "Iowa Hawkeyes",
+            "Team B": "Indiana Hoosiers",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62088/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "28",
+            "Rivels": "Fordham Rams vs Fairleigh Dickinson Knights",
+            "Team A": "Fordham Rams",
+            "Team B": "Fairleigh Dickinson Knights",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62092/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "29",
+            "Rivels": "Charleston Southern Buccaneers vs Warren Wilson Owls",
+            "Team A": "Charleston Southern Buccaneers",
+            "Team B": "Warren Wilson Owls",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62099/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "30",
+            "Rivels": "Seton Hall Pirates vs NJIT Highlanders",
+            "Team A": "Seton Hall Pirates",
+            "Team B": "NJIT Highlanders",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62103/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "31",
+            "Rivels": "Southeastern Louisiana Lions vs Houston Baptist Huskies",
+            "Team A": "Southeastern Louisiana Lions",
+            "Team B": "Houston Baptist Huskies",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62094/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "32",
+            "Rivels": "Tampa Bay Lightning vs Columbus Blue Jackets",
+            "Team A": "Tampa Bay Lightning",
+            "Team B": "Columbus Blue Jackets",
+            "Title": "NHL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/62098/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "33",
             "Rivels": "McNeese State Cowboys vs Incarnate Word Cardinals",
             "Team A": "McNeese State Cowboys",
             "Team B": "Incarnate Word Cardinals",
@@ -237,7 +269,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9438602712/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "30",
+            "Id": "34",
             "Rivels": "Loyola Marymount Lions vs Florida Gulf Coast Eagles",
             "Team A": "Loyola Marymount Lions",
             "Team B": "Florida Gulf Coast Eagles",
@@ -245,7 +277,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9438597056/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "31",
+            "Id": "35",
             "Rivels": "Louisiana Tech Bulldogs vs Memphis Tigers",
             "Team A": "Louisiana Tech Bulldogs",
             "Team B": "Memphis Tigers",
@@ -253,15 +285,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9438732800/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "32",
-            "Rivels": "Grand Canyon Antelopes vs Southeast Missouri State Redhawks",
-            "Team A": "Grand Canyon Antelopes",
-            "Team B": "Southeast Missouri State Redhawks",
-            "Title": "NCAA Women (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9438738456/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "33",
+            "Id": "36",
             "Rivels": "Mississippi Rebels vs William And Mary Tribe",
             "Team A": "Mississippi Rebels",
             "Team B": "William And Mary Tribe",
@@ -269,7 +293,15 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9438614024/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "34",
+            "Id": "37",
+            "Rivels": "Grand Canyon Antelopes vs Southeast Missouri State Redhawks",
+            "Team A": "Grand Canyon Antelopes",
+            "Team B": "Southeast Missouri State Redhawks",
+            "Title": "NCAA Women (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9438738456/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "38",
             "Rivels": "Houston Cougars vs Montana State Bobcats",
             "Team A": "Houston Cougars",
             "Team B": "Montana State Bobcats",
@@ -277,7 +309,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9438744112/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "35",
+            "Id": "39",
             "Rivels": "Vancouver Canucks vs Washington Capitals",
             "Team A": "Vancouver Canucks",
             "Team B": "Washington Capitals",
@@ -285,7 +317,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/8608398064/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "36",
+            "Id": "40",
             "Rivels": "Oklahoma Sooners vs Alabama State Hornets",
             "Team A": "Oklahoma Sooners",
             "Team B": "Alabama State Hornets",
@@ -293,7 +325,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9438619680/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "37",
+            "Id": "41",
             "Rivels": "Montana State Bobcats vs West Coast Baptist Eagles",
             "Team A": "Montana State Bobcats",
             "Team B": "West Coast Baptist Eagles",
