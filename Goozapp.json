@@ -1,11 +1,19 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "09/12/26 17:21:49 IST",
-    "Total_Matches": 30,
+    "Last update": "09/12/26 17:32:23 IST",
+    "Total_Matches": 32,
     "Live_Data": [
         {
             "Id": "1",
+            "Rivels": "Sacred Heart Pioneers vs UMass Lowell River Hawks",
+            "Team A": "Sacred Heart Pioneers",
+            "Team B": "UMass Lowell River Hawks",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9441888848/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "2",
             "Rivels": "Ball State Cardinals vs IUPUI Jaguars",
             "Team A": "Ball State Cardinals",
             "Team B": "IUPUI Jaguars",
@@ -13,20 +21,12 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9442465760/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "2",
+            "Id": "3",
             "Rivels": "Saint Joseph&#039;s Hawks vs Columbia Lions",
             "Team A": "Saint Joseph&#039;s Hawks",
             "Team B": "Columbia Lions",
             "Title": "NCAA Women (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/9442477072/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "3",
-            "Rivels": "Sacred Heart Pioneers vs UMass Lowell River Hawks",
-            "Team A": "Sacred Heart Pioneers",
-            "Team B": "UMass Lowell River Hawks",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9441888848/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "4",
@@ -62,19 +62,19 @@
         },
         {
             "Id": "8",
-            "Rivels": "VfB Stuttgart vs LOSC Lille",
-            "Team A": "VfB Stuttgart",
-            "Team B": "LOSC Lille",
-            "Title": "UEFA Champions League (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/8042526576/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "9",
             "Rivels": "Southampton vs Burnley",
             "Team A": "Southampton",
             "Team B": "Burnley",
             "Title": "Championship (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/8429939952/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "9",
+            "Rivels": "VfB Stuttgart vs LOSC Lille",
+            "Team A": "VfB Stuttgart",
+            "Team B": "LOSC Lille",
+            "Title": "UEFA Champions League (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8042526576/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "10",
@@ -166,6 +166,14 @@
         },
         {
             "Id": "21",
+            "Rivels": "Georgia Tech Yellow Jackets vs Citadel Bulldogs",
+            "Team A": "Georgia Tech Yellow Jackets",
+            "Team B": "Citadel Bulldogs",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9441956720/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "22",
             "Rivels": "East Carolina Pirates vs Coastal Carolina Chanticleers",
             "Team A": "East Carolina Pirates",
             "Team B": "Coastal Carolina Chanticleers",
@@ -173,20 +181,12 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9441939752/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "22",
+            "Id": "23",
             "Rivels": "New Jersey Devils vs Detroit Red Wings",
             "Team A": "New Jersey Devils",
             "Team B": "Detroit Red Wings",
             "Title": "NHL (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/8608793984/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "23",
-            "Rivels": "Georgia Tech Yellow Jackets vs Citadel Bulldogs",
-            "Team A": "Georgia Tech Yellow Jackets",
-            "Team B": "Citadel Bulldogs",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9441956720/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "24",
@@ -243,6 +243,22 @@
             "Team B": "Louisville Cardinals",
             "Title": "NCAA Women (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/9442669376/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "31",
+            "Rivels": "Los Angeles Kings vs San Jose Sharks",
+            "Team A": "Los Angeles Kings",
+            "Team B": "San Jose Sharks",
+            "Title": "NHL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8608799640/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "32",
+            "Rivels": "Brigham Young Cougars vs Utah State Aggies",
+            "Team A": "Brigham Young Cougars",
+            "Team B": "Utah State Aggies",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9442086808/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         }
     ]
 }
