@@ -1,11 +1,35 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "10/12/26 13:31:35 IST",
-    "Total_Matches": 3,
+    "Last update": "10/12/26 14:01:32 IST",
+    "Total_Matches": 9,
     "Live_Data": [
         {
             "Id": "1",
+            "Rivels": "New England Patriots vs Minnesota Vikings",
+            "Team A": "New England Patriots",
+            "Team B": "Minnesota Vikings",
+            "Title": "NFL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8706540976/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "2",
+            "Rivels": "Hapoel Be&#039;er Sheva vs Juventus",
+            "Team A": "Hapoel Be&#039;er Sheva",
+            "Team B": "Juventus",
+            "Title": "UEFA Europa League (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8074341576/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "3",
+            "Rivels": "Jagiellonia Białystok vs Crystal Palace",
+            "Team A": "Jagiellonia Białystok",
+            "Team B": "Crystal Palace",
+            "Title": "UEFA Europa League (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8074375512/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "4",
             "Rivels": "Olympique de Marseille vs Celta Vigo",
             "Team A": "Olympique de Marseille",
             "Team B": "Celta Vigo",
@@ -13,7 +37,23 @@
             "Link": "https://chatgpt.hereisman.net/playlist/8074601752/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "2",
+            "Id": "5",
+            "Rivels": "Omonia Nicosia vs Celtic",
+            "Team A": "Omonia Nicosia",
+            "Team B": "Celtic",
+            "Title": "UEFA Europa League (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8074618720/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "6",
+            "Rivels": "Riga FC vs Atalanta",
+            "Team A": "Riga FC",
+            "Team B": "Atalanta",
+            "Title": "UEFA Conference League (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8430810976/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "7",
             "Rivels": "AC Milan vs Sunderland",
             "Team A": "AC Milan",
             "Team B": "Sunderland",
@@ -21,12 +61,20 @@
             "Link": "https://chatgpt.hereisman.net/playlist/8074036152/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "3",
+            "Id": "8",
             "Rivels": "Brighton &amp; Hove Albion vs AS Monaco",
             "Team A": "Brighton &amp; Hove Albion",
             "Team B": "AS Monaco",
             "Title": "UEFA Conference League (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/8430839256/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "9",
+            "Rivels": "Al-Nassr vs Al-Hilal",
+            "Team A": "Al-Nassr",
+            "Team B": "Al-Hilal",
+            "Title": "Saudi Pro League (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8430935408/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         }
     ]
 }
