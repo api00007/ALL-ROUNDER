@@ -1,8 +1,8 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "14/12/26 10:25:49 IST",
-    "Total_Matches": 2,
+    "Last update": "14/12/26 10:31:39 IST",
+    "Total_Matches": 4,
     "Live_Data": [
         {
             "Id": "1",
@@ -37,6 +37,40 @@
             "UTC_Start": "2026/12/14 19:00:00 +0000",
             "UTC_End": "2026/12/14 21:30:00 +0000",
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8612334640/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "3",
+            "Category": "Serie A",
+            "Event_Name": "Juventus vs Monza",
+            "League_Name": "Serie A",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/23/image",
+            "Stream_Name": "SERIE A SERVER",
+            "Team_A": "Juventus",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Monza",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "15/12/2026; 01:15:00 IST",
+            "End_Time": "15/12/2026; 04:15:00 IST",
+            "UTC_Start": "2026/12/14 19:45:00 +0000",
+            "UTC_End": "2026/12/14 22:45:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8431359608/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "4",
+            "Category": "LaLiga",
+            "Event_Name": "Espanyol vs Celta Vigo",
+            "League_Name": "LaLiga",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/8/image",
+            "Stream_Name": "LALIGA SERVER",
+            "Team_A": "Espanyol",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Celta Vigo",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "15/12/2026; 01:30:00 IST",
+            "End_Time": "15/12/2026; 04:30:00 IST",
+            "UTC_Start": "2026/12/14 20:00:00 +0000",
+            "UTC_End": "2026/12/14 23:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8444170448/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         }
     ]
 }
