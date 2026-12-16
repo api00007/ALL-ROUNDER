@@ -1,8 +1,8 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "16/12/26 10:26:02 IST",
-    "Total_Matches": 10,
+    "Last update": "16/12/26 10:31:57 IST",
+    "Total_Matches": 13,
     "Live_Data": [
         {
             "Id": "1",
@@ -142,6 +142,40 @@
         },
         {
             "Id": "9",
+            "Category": "Soccer",
+            "Event_Name": "Crystal Palace vs Sunderland",
+            "League_Name": "EFL Cup",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/3666/image",
+            "Stream_Name": "EFL CUP SERVER",
+            "Team_A": "Crystal Palace",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Sunderland",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "17/12/2026; 01:00:00 IST",
+            "End_Time": "17/12/2026; 03:00:00 IST",
+            "UTC_Start": "2026/12/16 19:30:00 +0000",
+            "UTC_End": "2026/12/16 21:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9638050240/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "10",
+            "Category": "Soccer",
+            "Event_Name": "Liverpool FC vs Bournemouth",
+            "League_Name": "EFL Cup",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/3666/image",
+            "Stream_Name": "EFL CUP SERVER",
+            "Team_A": "Liverpool FC",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Bournemouth",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "17/12/2026; 01:30:00 IST",
+            "End_Time": "17/12/2026; 03:30:00 IST",
+            "UTC_Start": "2026/12/16 20:00:00 +0000",
+            "UTC_End": "2026/12/16 22:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9638055896/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "11",
             "Category": "Copa del Rey",
             "Event_Name": "Arosa SC vs Atlético Madrid",
             "League_Name": "Copa del Rey",
@@ -158,7 +192,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9638021960/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "10",
+            "Id": "12",
             "Category": "Copa del Rey",
             "Event_Name": "UE Sant Andreu vs Valencia",
             "League_Name": "Copa del Rey",
@@ -173,6 +207,23 @@
             "UTC_Start": "2026/12/16 20:00:00 +0000",
             "UTC_End": "2026/12/16 23:00:00 +0000",
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9638038928/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "13",
+            "Category": "Coppa Italia",
+            "Event_Name": "SSC Napoli vs Fiorentina",
+            "League_Name": "Coppa Italia",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "COPPA ITALIA SERVER",
+            "Team_A": "SSC Napoli",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Fiorentina",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "17/12/2026; 01:30:00 IST",
+            "End_Time": "17/12/2026; 04:30:00 IST",
+            "UTC_Start": "2026/12/16 20:00:00 +0000",
+            "UTC_End": "2026/12/16 23:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9638061552/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         }
     ]
 }
