@@ -1,8 +1,8 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "18/12/26 10:26:02 IST",
-    "Total_Matches": 6,
+    "Last update": "18/12/26 10:36:09 IST",
+    "Total_Matches": 9,
     "Live_Data": [
         {
             "Id": "1",
@@ -74,6 +74,23 @@
         },
         {
             "Id": "5",
+            "Category": "NCAA Men",
+            "Event_Name": "Florida Atlantic Owls vs Loyola Chicago Ramblers",
+            "League_Name": "NCAA Men",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "NCAA MEN SERVER",
+            "Team_A": "Florida Atlantic Owls",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Loyola Chicago Ramblers",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "19/12/2026; 00:30:00 IST",
+            "End_Time": "19/12/2026; 03:30:00 IST",
+            "UTC_Start": "2026/12/18 19:00:00 +0000",
+            "UTC_End": "2026/12/18 22:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9569669200/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "6",
             "Category": "American Football",
             "Event_Name": "Alabama vs Cincinnati",
             "League_Name": "CFB",
@@ -90,7 +107,41 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9619096984/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "6",
+            "Id": "7",
+            "Category": "Bundesliga",
+            "Event_Name": "FC Bayern München vs SV Werder Bremen",
+            "League_Name": "Bundesliga",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/35/image",
+            "Stream_Name": "BUNDESLIGA SERVER",
+            "Team_A": "FC Bayern München",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "SV Werder Bremen",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "19/12/2026; 01:00:00 IST",
+            "End_Time": "19/12/2026; 04:00:00 IST",
+            "UTC_Start": "2026/12/18 19:30:00 +0000",
+            "UTC_End": "2026/12/18 22:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9645765024/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "8",
+            "Category": "Serie A",
+            "Event_Name": "Lecce vs Inter",
+            "League_Name": "Serie A",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/23/image",
+            "Stream_Name": "SERIE A SERVER",
+            "Team_A": "Lecce",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Inter",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "19/12/2026; 01:15:00 IST",
+            "End_Time": "19/12/2026; 04:15:00 IST",
+            "UTC_Start": "2026/12/18 19:45:00 +0000",
+            "UTC_End": "2026/12/18 22:45:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9645708464/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "9",
             "Category": "American Football",
             "Event_Name": "BYU vs Indiana",
             "League_Name": "CFB",
