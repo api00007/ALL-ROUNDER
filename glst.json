@@ -1,28 +1,11 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "glst-scraper",
-    "Last update": "23/12/26 11:01:34 IST",
-    "Total_Matches": 4,
+    "Last update": "23/12/26 11:10:59 IST",
+    "Total_Matches": 3,
     "Live_Data": [
         {
             "Id": "1",
-            "Category": "American Football",
-            "Event_Name": "Arizona State Sun Devils at Washington Huskies",
-            "League_Name": "NCAA Football",
-            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/11200/image",
-            "Stream_Name": "NCAA FOOTBALL SERVER",
-            "Team_A": "Arizona State Sun Devils",
-            "Team_A_Logo": "https://streamcenter.st/api/images/badge/8f85e4f0-cbc3-469b-8e79-3c9fbdc7ea12.webp",
-            "Team_B": "Washington Huskies",
-            "Team_B_Logo": "https://streamcenter.st/api/images/badge/c8973078-0682-4cee-99dd-f4e8dca65c5f.webp",
-            "Start_Time": "23/12/2026; 07:10:00 IST",
-            "End_Time": "23/12/2026; 10:10:00 IST",
-            "UTC_Start": "2026/12/23 01:40:00 +0000",
-            "UTC_End": "2026/12/23 04:40:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://edgestream2.pro/hls/qsdnajbq32.m3u8|Referer=https://embedcenter.st\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "2",
             "Category": "Basketball",
             "Event_Name": "Dallas Mavericks at Golden State Warriors",
             "League_Name": "NBA",
@@ -39,7 +22,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://edgestream2.pro/hls/hfsdqtaxvb67.m3u8|Referer=https://embedcenter.st\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "3",
+            "Id": "2",
             "Category": "Hockey",
             "Event_Name": "Vegas Golden Knights at Anaheim Ducks",
             "League_Name": "NHL",
@@ -56,7 +39,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://edgestream2.pro/hls/bvnzadfvyt59.m3u8|Referer=https://embedcenter.st\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "4",
+            "Id": "3",
             "Category": "Hockey",
             "Event_Name": "San Jose Sharks at Seattle Kraken",
             "League_Name": "NHL",
