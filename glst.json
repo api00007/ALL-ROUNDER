@@ -1,7 +1,59 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "glst-scraper",
-    "Last update": "24/12/26 15:01:42 IST",
-    "Total_Matches": 0,
-    "Live_Data": []
+    "Last update": "24/12/26 15:21:05 IST",
+    "Total_Matches": 3,
+    "Live_Data": [
+        {
+            "Id": "1",
+            "Category": "American Football",
+            "Event_Name": "Wyoming Cowboys at Tulane Green Wave",
+            "League_Name": "NCAA Football",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/11200/image",
+            "Stream_Name": "NCAA FOOTBALL SERVER",
+            "Team_A": "Wyoming Cowboys",
+            "Team_A_Logo": "https://streamcenter.st/api/images/badge/cf21194d-07c2-4897-a62c-c3387a8b5515.webp",
+            "Team_B": "Tulane Green Wave",
+            "Team_B_Logo": "https://streamcenter.st/api/images/badge/92d13d7f-fd44-475b-8128-cc34c0da19cf.webp",
+            "Start_Time": "25/12/2026; 01:00:00 IST",
+            "End_Time": "25/12/2026; 04:00:00 IST",
+            "UTC_Start": "2026/12/24 19:30:00 +0000",
+            "UTC_End": "2026/12/24 22:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://edgestream2.pro/hls/JHDAJBDnjdna30.m3u8|Referer=https://embedcenter.st\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "2",
+            "Category": "American Football",
+            "Event_Name": "San Diego State Aztecs at UNLV Rebels",
+            "League_Name": "NCAA Football",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/11200/image",
+            "Stream_Name": "NCAA FOOTBALL SERVER",
+            "Team_A": "San Diego State Aztecs",
+            "Team_A_Logo": "https://streamcenter.st/api/images/badge/ded6ed02-f25d-4e42-89c9-a2ca3f865fc8.webp",
+            "Team_B": "UNLV Rebels",
+            "Team_B_Logo": "https://streamcenter.st/api/images/badge/c9892c2f-6da3-491f-80b8-dd670a06e0f8.webp",
+            "Start_Time": "25/12/2026; 05:30:00 IST",
+            "End_Time": "25/12/2026; 08:30:00 IST",
+            "UTC_Start": "2026/12/25 00:00:00 +0000",
+            "UTC_End": "2026/12/25 03:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://edgestream2.pro/hls/sfjnzabacah31.m3u8|Referer=https://embedcenter.st\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "3",
+            "Category": "American Football",
+            "Event_Name": "Houston Texans at Philadelphia Eagles",
+            "League_Name": "NFL",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/9464/image",
+            "Stream_Name": "NFL SERVER",
+            "Team_A": "Houston Texans",
+            "Team_A_Logo": "https://streamcenter.st/api/images/badge/6518d94e-2fb6-4a91-b14b-3343f57dd9e5.webp",
+            "Team_B": "Philadelphia Eagles",
+            "Team_B_Logo": "https://streamcenter.st/api/images/badge/a5e4a440-fb62-4577-a62c-5e944012f1a3.webp",
+            "Start_Time": "25/12/2026; 06:45:00 IST",
+            "End_Time": "25/12/2026; 09:45:00 IST",
+            "UTC_Start": "2026/12/25 01:15:00 +0000",
+            "UTC_End": "2026/12/25 04:15:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://edgestream2.pro/hls/qsdnajbq32.m3u8|Referer=https://embedcenter.st\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        }
+    ]
 }
