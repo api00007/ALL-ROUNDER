@@ -1,11 +1,28 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "24/12/26 18:06:06 IST",
-    "Total_Matches": 4,
+    "Last update": "24/12/26 18:11:12 IST",
+    "Total_Matches": 7,
     "Live_Data": [
         {
             "Id": "1",
+            "Category": "American Football",
+            "Event_Name": "NFL Network",
+            "League_Name": "NFL",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/9464/image",
+            "Stream_Name": "NFL SERVER",
+            "Team_A": "NFL Network",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "NFL Network",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "24/12/2026; 18:00:00 IST",
+            "End_Time": "24/12/2026; 21:30:00 IST",
+            "UTC_Start": "2026/12/24 12:30:00 +0000",
+            "UTC_End": "2026/12/24 16:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/54923/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "2",
             "Category": "Boxing",
             "Event_Name": "Jake Paul vs Cedric Doumbe",
             "League_Name": "Boxing",
@@ -22,7 +39,41 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/63381/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "2",
+            "Id": "3",
+            "Category": "Boxing",
+            "Event_Name": "Jake Paul vs Cedric Doumbe",
+            "League_Name": "Boxing",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/11235/image",
+            "Stream_Name": "HD SERVER",
+            "Team_A": "Jake Paul",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Cedric Doumbe",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "24/12/2026; 18:00:00 IST",
+            "End_Time": "24/12/2026; 21:00:00 IST",
+            "UTC_Start": "2026/12/24 12:30:00 +0000",
+            "UTC_End": "2026/12/24 15:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/63382/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "4",
+            "Category": "Boxing",
+            "Event_Name": "Jake Paul vs Cedric Doumbe",
+            "League_Name": "Boxing",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/11235/image",
+            "Stream_Name": "HD SERVER 2",
+            "Team_A": "Jake Paul",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Cedric Doumbe",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "24/12/2026; 18:00:00 IST",
+            "End_Time": "24/12/2026; 21:00:00 IST",
+            "UTC_Start": "2026/12/24 12:30:00 +0000",
+            "UTC_End": "2026/12/24 15:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/63383/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "5",
             "Category": "American Football",
             "Event_Name": "Tulane vs Wyoming",
             "League_Name": "CFB",
@@ -39,7 +90,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9686991608/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "3",
+            "Id": "6",
             "Category": "American Football",
             "Event_Name": "UNLV vs San Diego St.",
             "League_Name": "CFB",
@@ -56,7 +107,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9686997264/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "4",
+            "Id": "7",
             "Category": "American Football",
             "Event_Name": "Philadelphia Eagles vs Houston Texans",
             "League_Name": "NFL",
