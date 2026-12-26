@@ -1,8 +1,8 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "26/12/26 17:22:03 IST",
-    "Total_Matches": 30,
+    "Last update": "26/12/26 17:42:08 IST",
+    "Total_Matches": 33,
     "Live_Data": [
         {
             "Id": "1",
@@ -86,19 +86,19 @@
         },
         {
             "Id": "11",
-            "Rivels": "Atlanta Hawks vs Charlotte Hornets",
-            "Team A": "Atlanta Hawks",
-            "Team B": "Charlotte Hornets",
-            "Title": "NBA (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9696159984/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "12",
             "Rivels": "North Carolina vs Illinois",
             "Team A": "North Carolina",
             "Team B": "Illinois",
             "Title": "CFB (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/9696007272/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "12",
+            "Rivels": "Atlanta Hawks vs Charlotte Hornets",
+            "Team A": "Atlanta Hawks",
+            "Team B": "Charlotte Hornets",
+            "Title": "NBA (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9696159984/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "13",
@@ -142,6 +142,14 @@
         },
         {
             "Id": "18",
+            "Rivels": "Montréal Canadiens vs Toronto Maple Leafs",
+            "Team A": "Montréal Canadiens",
+            "Team B": "Toronto Maple Leafs",
+            "Title": "NHL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8618906912/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "19",
             "Rivels": "Orlando Magic vs Toronto Raptors",
             "Team A": "Orlando Magic",
             "Team B": "Toronto Raptors",
@@ -149,20 +157,12 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9696176952/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "19",
+            "Id": "20",
             "Rivels": "Nashville Predators vs Detroit Red Wings",
             "Team A": "Nashville Predators",
             "Team B": "Detroit Red Wings",
             "Title": "NHL (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/8618912568/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "20",
-            "Rivels": "Montréal Canadiens vs Toronto Maple Leafs",
-            "Team A": "Montréal Canadiens",
-            "Team B": "Toronto Maple Leafs",
-            "Title": "NHL (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/8618906912/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "21",
@@ -182,19 +182,19 @@
         },
         {
             "Id": "23",
-            "Rivels": "Buffalo Sabres vs New Jersey Devils",
-            "Team A": "Buffalo Sabres",
-            "Team B": "New Jersey Devils",
-            "Title": "NHL (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/8618889944/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "24",
             "Rivels": "Boston Bruins vs New York Islanders",
             "Team A": "Boston Bruins",
             "Team B": "New York Islanders",
             "Title": "NHL (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/8618884288/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "24",
+            "Rivels": "Buffalo Sabres vs New Jersey Devils",
+            "Team A": "Buffalo Sabres",
+            "Team B": "New Jersey Devils",
+            "Title": "NHL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8618889944/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "25",
@@ -206,22 +206,6 @@
         },
         {
             "Id": "26",
-            "Rivels": "Dallas Mavericks vs Phoenix Suns",
-            "Team A": "Dallas Mavericks",
-            "Team B": "Phoenix Suns",
-            "Title": "NBA (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9696188264/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "27",
-            "Rivels": "Chicago Bulls vs Detroit Pistons",
-            "Team A": "Chicago Bulls",
-            "Team B": "Detroit Pistons",
-            "Title": "NBA (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9696182608/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "28",
             "Rivels": "Minnesota Vikings vs Washington Commanders",
             "Team A": "Minnesota Vikings",
             "Team B": "Washington Commanders",
@@ -229,7 +213,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/8706801152/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "29",
+            "Id": "27",
             "Rivels": "Washington Capitals vs Columbus Blue Jackets",
             "Team A": "Washington Capitals",
             "Team B": "Columbus Blue Jackets",
@@ -237,7 +221,47 @@
             "Link": "https://chatgpt.hereisman.net/playlist/8618918224/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
+            "Id": "28",
+            "Rivels": "Dallas Mavericks vs Phoenix Suns",
+            "Team A": "Dallas Mavericks",
+            "Team B": "Phoenix Suns",
+            "Title": "NBA (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9696188264/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "29",
+            "Rivels": "Chicago Bulls vs Detroit Pistons",
+            "Team A": "Chicago Bulls",
+            "Team B": "Detroit Pistons",
+            "Title": "NBA (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9696182608/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
             "Id": "30",
+            "Rivels": "Calgary Flames vs Vancouver Canucks",
+            "Team A": "Calgary Flames",
+            "Team B": "Vancouver Canucks",
+            "Title": "NHL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8618923880/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "31",
+            "Rivels": "Los Angeles Kings vs Utah Mammoth",
+            "Team A": "Los Angeles Kings",
+            "Team B": "Utah Mammoth",
+            "Title": "NHL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8618929536/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "32",
+            "Rivels": "San Jose Sharks vs Vegas Golden Knights",
+            "Team A": "San Jose Sharks",
+            "Team B": "Vegas Golden Knights",
+            "Title": "NHL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8618935192/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "33",
             "Rivels": "Los Angeles Clippers vs Memphis Grizzlies",
             "Team A": "Los Angeles Clippers",
             "Team B": "Memphis Grizzlies",
