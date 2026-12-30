@@ -1,27 +1,11 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "30/12/26 11:41:33 IST",
-    "Total_Matches": 19,
+    "Last update": "30/12/26 11:51:45 IST",
+    "Total_Matches": 17,
     "Live_Data": [
         {
             "Id": "1",
-            "Rivels": "Los Angeles Lakers vs Houston Rockets",
-            "Team A": "Los Angeles Lakers",
-            "Team B": "Houston Rockets",
-            "Title": "NBA (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/63683/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "2",
-            "Rivels": "Los Angeles Lakers vs Houston Rockets",
-            "Team A": "Los Angeles Lakers",
-            "Team B": "Houston Rockets",
-            "Title": "NBA (S-2)",
-            "Link": "https://chatgpt.hereisman.net/playlist/63682/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "3",
             "Rivels": "Auburn vs Louisville",
             "Team A": "Auburn",
             "Team B": "Louisville",
@@ -29,12 +13,28 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9735225976/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "4",
+            "Id": "2",
             "Rivels": "Michigan Wolverines vs Toledo Rockets",
             "Team A": "Michigan Wolverines",
             "Team B": "Toledo Rockets",
             "Title": "NCAA Men (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/9720757928/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "3",
+            "Rivels": "Notre Dame Fighting Irish vs Stanford Cardinal",
+            "Team A": "Notre Dame Fighting Irish",
+            "Team B": "Stanford Cardinal",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9720786208/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "4",
+            "Rivels": "Nebraska Cornhuskers vs New Haven Chargers",
+            "Team A": "Nebraska Cornhuskers",
+            "Team B": "New Haven Chargers",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9720780552/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "5",
@@ -46,54 +46,6 @@
         },
         {
             "Id": "6",
-            "Rivels": "Notre Dame Fighting Irish vs Stanford Cardinal",
-            "Team A": "Notre Dame Fighting Irish",
-            "Team B": "Stanford Cardinal",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9720786208/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "7",
-            "Rivels": "Nebraska Cornhuskers vs New Haven Chargers",
-            "Team A": "Nebraska Cornhuskers",
-            "Team B": "New Haven Chargers",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9720780552/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "8",
-            "Rivels": "Crystal Palace vs Bournemouth",
-            "Team A": "Crystal Palace",
-            "Team B": "Bournemouth",
-            "Title": "Premier League (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9744303856/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "9",
-            "Rivels": "Fulham vs Arsenal",
-            "Team A": "Fulham",
-            "Team B": "Arsenal",
-            "Title": "Premier League (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9744309512/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "10",
-            "Rivels": "Manchester United vs Sunderland",
-            "Team A": "Manchester United",
-            "Team B": "Sunderland",
-            "Title": "Premier League (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9744315168/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "11",
-            "Rivels": "Newcastle United vs Nottingham Forest",
-            "Team A": "Newcastle United",
-            "Team B": "Nottingham Forest",
-            "Title": "Premier League (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9744320824/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "12",
             "Rivels": "Coventry City vs Brentford",
             "Team A": "Coventry City",
             "Team B": "Brentford",
@@ -101,7 +53,39 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9744298200/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "13",
+            "Id": "7",
+            "Rivels": "Fulham vs Arsenal",
+            "Team A": "Fulham",
+            "Team B": "Arsenal",
+            "Title": "Premier League (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9744309512/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "8",
+            "Rivels": "Manchester United vs Sunderland",
+            "Team A": "Manchester United",
+            "Team B": "Sunderland",
+            "Title": "Premier League (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9744315168/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "9",
+            "Rivels": "Newcastle United vs Nottingham Forest",
+            "Team A": "Newcastle United",
+            "Team B": "Nottingham Forest",
+            "Title": "Premier League (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9744320824/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "10",
+            "Rivels": "Crystal Palace vs Bournemouth",
+            "Team A": "Crystal Palace",
+            "Team B": "Bournemouth",
+            "Title": "Premier League (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9744303856/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "11",
             "Rivels": "Kentucky vs Penn State",
             "Team A": "Kentucky",
             "Team B": "Penn State",
@@ -109,7 +93,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9735231632/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "14",
+            "Id": "12",
             "Rivels": "Ipswich Town vs Chelsea",
             "Team A": "Ipswich Town",
             "Team B": "Chelsea",
@@ -117,12 +101,28 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9744332136/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "15",
+            "Id": "13",
             "Rivels": "Aston Villa vs Liverpool FC",
             "Team A": "Aston Villa",
             "Team B": "Liverpool FC",
             "Title": "Premier League (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/9744326480/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "14",
+            "Rivels": "New York Islanders vs Washington Capitals",
+            "Team A": "New York Islanders",
+            "Team B": "Washington Capitals",
+            "Title": "NHL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8621474736/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "15",
+            "Rivels": "DePaul Blue Demons vs Seton Hall Pirates",
+            "Team A": "DePaul Blue Demons",
+            "Team B": "Seton Hall Pirates",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9720797520/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "16",
@@ -134,22 +134,6 @@
         },
         {
             "Id": "17",
-            "Rivels": "New York Islanders vs Washington Capitals",
-            "Team A": "New York Islanders",
-            "Team B": "Washington Capitals",
-            "Title": "NHL (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/8621474736/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "18",
-            "Rivels": "DePaul Blue Demons vs Seton Hall Pirates",
-            "Team A": "DePaul Blue Demons",
-            "Team B": "Seton Hall Pirates",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9720797520/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "19",
             "Rivels": "Ohio State Buckeyes vs Oregon Ducks",
             "Team A": "Ohio State Buckeyes",
             "Team B": "Oregon Ducks",
