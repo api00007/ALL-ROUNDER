@@ -1,8 +1,8 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "30/12/26 13:41:57 IST",
-    "Total_Matches": 20,
+    "Last update": "30/12/26 14:32:31 IST",
+    "Total_Matches": 22,
     "Live_Data": [
         {
             "Id": "1",
@@ -22,11 +22,11 @@
         },
         {
             "Id": "3",
-            "Rivels": "Norway U20 vs Latvia U20",
-            "Team A": "Norway U20",
-            "Team B": "Latvia U20",
-            "Title": "World Junior Ice Hockey Championships (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9735310816/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Rivels": "Nebraska Cornhuskers vs New Haven Chargers",
+            "Team A": "Nebraska Cornhuskers",
+            "Team B": "New Haven Chargers",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9720780552/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "4",
@@ -38,30 +38,14 @@
         },
         {
             "Id": "5",
-            "Rivels": "Nebraska Cornhuskers vs New Haven Chargers",
-            "Team A": "Nebraska Cornhuskers",
-            "Team B": "New Haven Chargers",
-            "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9720780552/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Rivels": "Norway U20 vs Latvia U20",
+            "Team A": "Norway U20",
+            "Team B": "Latvia U20",
+            "Title": "World Junior Ice Hockey Championships (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9735310816/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "6",
-            "Rivels": "Coventry City vs Brentford",
-            "Team A": "Coventry City",
-            "Team B": "Brentford",
-            "Title": "Premier League (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9744298200/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "7",
-            "Rivels": "Fulham vs Arsenal",
-            "Team A": "Fulham",
-            "Team B": "Arsenal",
-            "Title": "Premier League (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9744309512/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "8",
             "Rivels": "Manchester United vs Sunderland",
             "Team A": "Manchester United",
             "Team B": "Sunderland",
@@ -69,7 +53,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9744315168/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "9",
+            "Id": "7",
             "Rivels": "Newcastle United vs Nottingham Forest",
             "Team A": "Newcastle United",
             "Team B": "Nottingham Forest",
@@ -77,12 +61,28 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9744320824/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "10",
+            "Id": "8",
+            "Rivels": "Coventry City vs Brentford",
+            "Team A": "Coventry City",
+            "Team B": "Brentford",
+            "Title": "Premier League (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9744298200/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "9",
             "Rivels": "Crystal Palace vs Bournemouth",
             "Team A": "Crystal Palace",
             "Team B": "Bournemouth",
             "Title": "Premier League (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/9744303856/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "10",
+            "Rivels": "Fulham vs Arsenal",
+            "Team A": "Fulham",
+            "Team B": "Arsenal",
+            "Title": "Premier League (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9744309512/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "11",
@@ -110,14 +110,6 @@
         },
         {
             "Id": "14",
-            "Rivels": "New York Islanders vs Washington Capitals",
-            "Team A": "New York Islanders",
-            "Team B": "Washington Capitals",
-            "Title": "NHL (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/8621474736/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "15",
             "Rivels": "DePaul Blue Demons vs Seton Hall Pirates",
             "Team A": "DePaul Blue Demons",
             "Team B": "Seton Hall Pirates",
@@ -125,12 +117,20 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9720797520/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "16",
+            "Id": "15",
             "Rivels": "North Carolina Tar Heels vs California Golden Bears",
             "Team A": "North Carolina Tar Heels",
             "Team B": "California Golden Bears",
             "Title": "NCAA Men (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/9720808832/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "16",
+            "Rivels": "New York Islanders vs Washington Capitals",
+            "Team A": "New York Islanders",
+            "Team B": "Washington Capitals",
+            "Title": "NHL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8621474736/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "17",
@@ -142,11 +142,11 @@
         },
         {
             "Id": "18",
-            "Rivels": "Providence Friars vs St. John&#039;s Red Storm",
-            "Team A": "Providence Friars",
-            "Team B": "St. John&#039;s Red Storm",
+            "Rivels": "Youngstown State Penguins vs Northern Illinois Huskies",
+            "Team A": "Youngstown State Penguins",
+            "Team B": "Northern Illinois Huskies",
             "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9720831456/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Link": "https://chatgpt.hereisman.net/playlist/9720854080/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "19",
@@ -158,11 +158,27 @@
         },
         {
             "Id": "20",
-            "Rivels": "Youngstown State Penguins vs Northern Illinois Huskies",
-            "Team A": "Youngstown State Penguins",
-            "Team B": "Northern Illinois Huskies",
+            "Rivels": "Providence Friars vs St. John&#039;s Red Storm",
+            "Team A": "Providence Friars",
+            "Team B": "St. John&#039;s Red Storm",
             "Title": "NCAA Men (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9720854080/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Link": "https://chatgpt.hereisman.net/playlist/9720831456/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "21",
+            "Rivels": "Florida Panthers vs Buffalo Sabres",
+            "Team A": "Florida Panthers",
+            "Team B": "Buffalo Sabres",
+            "Title": "NHL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/8621480392/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "22",
+            "Rivels": "Detroit Pistons vs New Orleans Pelicans",
+            "Team A": "Detroit Pistons",
+            "Team B": "New Orleans Pelicans",
+            "Title": "NBA (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9719717224/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         }
     ]
 }
