@@ -1,8 +1,8 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "30/12/26 16:26:59 IST",
-    "Total_Matches": 31,
+    "Last update": "30/12/26 16:32:50 IST",
+    "Total_Matches": 34,
     "Live_Data": [
         {
             "Id": "1",
@@ -40,6 +40,23 @@
         },
         {
             "Id": "3",
+            "Category": "NCAA Men",
+            "Event_Name": "Nebraska Cornhuskers vs New Haven Chargers",
+            "League_Name": "NCAA Men",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "NCAA MEN SERVER",
+            "Team_A": "Nebraska Cornhuskers",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "New Haven Chargers",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "31/12/2026; 00:30:00 IST",
+            "End_Time": "31/12/2026; 03:30:00 IST",
+            "UTC_Start": "2026/12/30 19:00:00 +0000",
+            "UTC_End": "2026/12/30 22:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9720780552/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "4",
             "Category": "World Junior Ice Hockey Championships",
             "Event_Name": "Norway U20 vs Latvia U20",
             "League_Name": "World Junior Ice Hockey Championships",
@@ -56,7 +73,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9735310816/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "4",
+            "Id": "5",
             "Category": "NCAA Men",
             "Event_Name": "Notre Dame Fighting Irish vs Stanford Cardinal",
             "League_Name": "NCAA Men",
@@ -71,23 +88,6 @@
             "UTC_Start": "2026/12/30 19:00:00 +0000",
             "UTC_End": "2026/12/30 22:00:00 +0000",
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9720786208/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "5",
-            "Category": "NCAA Men",
-            "Event_Name": "Nebraska Cornhuskers vs New Haven Chargers",
-            "League_Name": "NCAA Men",
-            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Stream_Name": "NCAA MEN SERVER",
-            "Team_A": "Nebraska Cornhuskers",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "New Haven Chargers",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "31/12/2026; 00:30:00 IST",
-            "End_Time": "31/12/2026; 03:30:00 IST",
-            "UTC_Start": "2026/12/30 19:00:00 +0000",
-            "UTC_End": "2026/12/30 22:00:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9720780552/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
             "Id": "6",
@@ -109,23 +109,6 @@
         {
             "Id": "7",
             "Category": "Premier League",
-            "Event_Name": "Crystal Palace vs Bournemouth",
-            "League_Name": "Premier League",
-            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/17/image",
-            "Stream_Name": "PREMIER LEAGUE SERVER",
-            "Team_A": "Crystal Palace",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Bournemouth",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "31/12/2026; 01:00:00 IST",
-            "End_Time": "31/12/2026; 04:00:00 IST",
-            "UTC_Start": "2026/12/30 19:30:00 +0000",
-            "UTC_End": "2026/12/30 22:30:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9744303856/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "8",
-            "Category": "Premier League",
             "Event_Name": "Fulham vs Arsenal",
             "League_Name": "Premier League",
             "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/17/image",
@@ -139,6 +122,23 @@
             "UTC_Start": "2026/12/30 19:30:00 +0000",
             "UTC_End": "2026/12/30 22:30:00 +0000",
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9744309512/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "8",
+            "Category": "Premier League",
+            "Event_Name": "Newcastle United vs Nottingham Forest",
+            "League_Name": "Premier League",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/17/image",
+            "Stream_Name": "PREMIER LEAGUE SERVER",
+            "Team_A": "Newcastle United",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Nottingham Forest",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "31/12/2026; 01:00:00 IST",
+            "End_Time": "31/12/2026; 04:00:00 IST",
+            "UTC_Start": "2026/12/30 19:30:00 +0000",
+            "UTC_End": "2026/12/30 22:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9744320824/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
             "Id": "9",
@@ -160,19 +160,19 @@
         {
             "Id": "10",
             "Category": "Premier League",
-            "Event_Name": "Newcastle United vs Nottingham Forest",
+            "Event_Name": "Crystal Palace vs Bournemouth",
             "League_Name": "Premier League",
             "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/17/image",
             "Stream_Name": "PREMIER LEAGUE SERVER",
-            "Team_A": "Newcastle United",
+            "Team_A": "Crystal Palace",
             "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Nottingham Forest",
+            "Team_B": "Bournemouth",
             "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
             "Start_Time": "31/12/2026; 01:00:00 IST",
             "End_Time": "31/12/2026; 04:00:00 IST",
             "UTC_Start": "2026/12/30 19:30:00 +0000",
             "UTC_End": "2026/12/30 22:30:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9744320824/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9744303856/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
             "Id": "11",
@@ -346,23 +346,6 @@
         },
         {
             "Id": "21",
-            "Category": "Basketball",
-            "Event_Name": "Detroit Pistons vs New Orleans Pelicans",
-            "League_Name": "NBA",
-            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/132/image",
-            "Stream_Name": "NBA SERVER",
-            "Team_A": "Detroit Pistons",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "New Orleans Pelicans",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "31/12/2026; 05:30:00 IST",
-            "End_Time": "31/12/2026; 08:00:00 IST",
-            "UTC_Start": "2026/12/31 00:00:00 +0000",
-            "UTC_End": "2026/12/31 02:30:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9719717224/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "22",
             "Category": "Hockey",
             "Event_Name": "Florida Panthers vs Buffalo Sabres",
             "League_Name": "NHL",
@@ -377,6 +360,23 @@
             "UTC_Start": "2026/12/31 00:00:00 +0000",
             "UTC_End": "2026/12/31 02:30:00 +0000",
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/8621480392/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "22",
+            "Category": "Basketball",
+            "Event_Name": "Detroit Pistons vs New Orleans Pelicans",
+            "League_Name": "NBA",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/132/image",
+            "Stream_Name": "NBA SERVER",
+            "Team_A": "Detroit Pistons",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "New Orleans Pelicans",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "31/12/2026; 05:30:00 IST",
+            "End_Time": "31/12/2026; 08:00:00 IST",
+            "UTC_Start": "2026/12/31 00:00:00 +0000",
+            "UTC_End": "2026/12/31 02:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9719717224/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
             "Id": "23",
@@ -448,6 +448,23 @@
         },
         {
             "Id": "27",
+            "Category": "Basketball",
+            "Event_Name": "Chicago Bulls vs Boston Celtics",
+            "League_Name": "NBA",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/132/image",
+            "Stream_Name": "NBA SERVER",
+            "Team_A": "Chicago Bulls",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Boston Celtics",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "31/12/2026; 06:30:00 IST",
+            "End_Time": "31/12/2026; 09:00:00 IST",
+            "UTC_Start": "2026/12/31 01:00:00 +0000",
+            "UTC_End": "2026/12/31 03:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9719728536/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "28",
             "Category": "NCAA Men",
             "Event_Name": "Georgetown Hoyas vs Xavier Musketeers",
             "League_Name": "NCAA Men",
@@ -464,7 +481,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9720944576/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "28",
+            "Id": "29",
             "Category": "NCAA Men",
             "Event_Name": "St. Bonaventure Bonnies vs VCU Rams",
             "League_Name": "NCAA Men",
@@ -481,7 +498,7 @@
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9720955888/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
-            "Id": "29",
+            "Id": "30",
             "Category": "NCAA Men",
             "Event_Name": "Tulsa Golden Hurricane vs South Florida Bulls",
             "League_Name": "NCAA Men",
@@ -496,23 +513,6 @@
             "UTC_Start": "2026/12/31 01:00:00 +0000",
             "UTC_End": "2026/12/31 04:00:00 +0000",
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9720961544/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
-        },
-        {
-            "Id": "30",
-            "Category": "Basketball",
-            "Event_Name": "Chicago Bulls vs Boston Celtics",
-            "League_Name": "NBA",
-            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/132/image",
-            "Stream_Name": "NBA SERVER",
-            "Team_A": "Chicago Bulls",
-            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Team_B": "Boston Celtics",
-            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
-            "Start_Time": "31/12/2026; 06:30:00 IST",
-            "End_Time": "31/12/2026; 09:00:00 IST",
-            "UTC_Start": "2026/12/31 01:00:00 +0000",
-            "UTC_End": "2026/12/31 03:30:00 +0000",
-            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9719728536/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         },
         {
             "Id": "31",
@@ -530,6 +530,57 @@
             "UTC_Start": "2026/12/31 01:00:00 +0000",
             "UTC_End": "2026/12/31 04:00:00 +0000",
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9720972856/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "32",
+            "Category": "Basketball",
+            "Event_Name": "Utah Jazz vs New York Knicks",
+            "League_Name": "NBA",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/132/image",
+            "Stream_Name": "NBA SERVER",
+            "Team_A": "Utah Jazz",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "New York Knicks",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "31/12/2026; 07:30:00 IST",
+            "End_Time": "31/12/2026; 10:00:00 IST",
+            "UTC_Start": "2026/12/31 02:00:00 +0000",
+            "UTC_End": "2026/12/31 04:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9719739848/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "33",
+            "Category": "Basketball",
+            "Event_Name": "Phoenix Suns vs Philadelphia 76ers",
+            "League_Name": "NBA",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/132/image",
+            "Stream_Name": "NBA SERVER",
+            "Team_A": "Phoenix Suns",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Philadelphia 76ers",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "31/12/2026; 07:30:00 IST",
+            "End_Time": "31/12/2026; 10:00:00 IST",
+            "UTC_Start": "2026/12/31 02:00:00 +0000",
+            "UTC_End": "2026/12/31 04:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9719734192/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "34",
+            "Category": "NCAA Men",
+            "Event_Name": "SIU Edwardsville Cougars vs Lindenwood Lions",
+            "League_Name": "NCAA Men",
+            "League_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Stream_Name": "NCAA MEN SERVER",
+            "Team_A": "SIU Edwardsville Cougars",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Lindenwood Lions",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "31/12/2026; 07:30:00 IST",
+            "End_Time": "31/12/2026; 10:30:00 IST",
+            "UTC_Start": "2026/12/31 02:00:00 +0000",
+            "UTC_End": "2026/12/31 05:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9720978512/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         }
     ]
 }
