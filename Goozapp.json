@@ -1,8 +1,8 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "31/12/26 14:11:40 IST",
-    "Total_Matches": 23,
+    "Last update": "31/12/26 14:32:20 IST",
+    "Total_Matches": 25,
     "Live_Data": [
         {
             "Id": "1",
@@ -22,14 +22,6 @@
         },
         {
             "Id": "3",
-            "Rivels": "Latvia U20 vs Switzerland U20",
-            "Team A": "Latvia U20",
-            "Team B": "Switzerland U20",
-            "Title": "World Junior Ice Hockey Championships (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9735554024/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "4",
             "Rivels": "Charlotte Hornets vs San Antonio Spurs",
             "Team A": "Charlotte Hornets",
             "Team B": "San Antonio Spurs",
@@ -37,15 +29,15 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9721651576/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "5",
-            "Rivels": "Ottawa Senators vs Pittsburgh Penguins",
-            "Team A": "Ottawa Senators",
-            "Team B": "Pittsburgh Penguins",
-            "Title": "NHL (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9735390000/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+            "Id": "4",
+            "Rivels": "Latvia U20 vs Switzerland U20",
+            "Team A": "Latvia U20",
+            "Team B": "Switzerland U20",
+            "Title": "World Junior Ice Hockey Championships (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9735554024/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "6",
+            "Id": "5",
             "Rivels": "Tampa Bay Lightning vs Montréal Canadiens",
             "Team A": "Tampa Bay Lightning",
             "Team B": "Montréal Canadiens",
@@ -53,7 +45,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9735395656/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "7",
+            "Id": "6",
             "Rivels": "UCLA vs SMU",
             "Team A": "UCLA",
             "Team B": "SMU",
@@ -61,7 +53,7 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9735350408/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "8",
+            "Id": "7",
             "Rivels": "Columbus Blue Jackets vs Washington Capitals",
             "Team A": "Columbus Blue Jackets",
             "Team B": "Washington Capitals",
@@ -69,12 +61,20 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9735378688/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "9",
+            "Id": "8",
             "Rivels": "Detroit Red Wings vs Carolina Hurricanes",
             "Team A": "Detroit Red Wings",
             "Team B": "Carolina Hurricanes",
             "Title": "NHL (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/9735384344/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "9",
+            "Rivels": "Ottawa Senators vs Pittsburgh Penguins",
+            "Team A": "Ottawa Senators",
+            "Team B": "Pittsburgh Penguins",
+            "Title": "NHL (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9735390000/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "10",
@@ -158,14 +158,6 @@
         },
         {
             "Id": "20",
-            "Rivels": "Syracuse Orange vs North Carolina Tar Heels",
-            "Team A": "Syracuse Orange",
-            "Team B": "North Carolina Tar Heels",
-            "Title": "NCAA Women (S-1)",
-            "Link": "https://chatgpt.hereisman.net/playlist/9722777120/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
-        },
-        {
-            "Id": "21",
             "Rivels": "Florida Atlantic Owls vs Charlotte 49ers",
             "Team A": "Florida Atlantic Owls",
             "Team B": "Charlotte 49ers",
@@ -173,12 +165,20 @@
             "Link": "https://chatgpt.hereisman.net/playlist/9722234144/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
-            "Id": "22",
+            "Id": "21",
             "Rivels": "Kennesaw State Owls vs Western Kentucky Hilltoppers",
             "Team A": "Kennesaw State Owls",
             "Team B": "Western Kentucky Hilltoppers",
             "Title": "NCAA Men (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/9722239800/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "22",
+            "Rivels": "Syracuse Orange vs North Carolina Tar Heels",
+            "Team A": "Syracuse Orange",
+            "Team B": "North Carolina Tar Heels",
+            "Title": "NCAA Women (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9722777120/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         },
         {
             "Id": "23",
@@ -187,6 +187,22 @@
             "Team B": "Brooklyn Nets",
             "Title": "NBA (S-1)",
             "Link": "https://chatgpt.hereisman.net/playlist/9721679856/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "24",
+            "Rivels": "South Carolina Gamecocks vs Alabama Crimson Tide",
+            "Team A": "South Carolina Gamecocks",
+            "Team B": "Alabama Crimson Tide",
+            "Title": "NCAA Women (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9722799744/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
+        },
+        {
+            "Id": "25",
+            "Rivels": "Butler Bulldogs vs Connecticut Huskies",
+            "Team A": "Butler Bulldogs",
+            "Team B": "Connecticut Huskies",
+            "Title": "NCAA Men (S-1)",
+            "Link": "https://chatgpt.hereisman.net/playlist/9722251112/load-playlist.m3u8|Referer=https://gooz.aapmains.net"
         }
     ]
 }
