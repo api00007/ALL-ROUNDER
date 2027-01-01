@@ -1,8 +1,8 @@
 {
     "Owner": "Ivan-FluX",
     "App name": "Goozapp-auto-scraper",
-    "Last update": "01/01/27 10:26:12 IST",
-    "Total_Matches": 4,
+    "Last update": "01/01/27 10:31:46 IST",
+    "Total_Matches": 6,
     "Live_Data": [
         {
             "Id": "1",
@@ -71,6 +71,40 @@
             "UTC_Start": "2027/01/01 19:00:00 +0000",
             "UTC_End": "2027/01/01 22:00:00 +0000",
             "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9723614208/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "5",
+            "Category": "Premier League",
+            "Event_Name": "Leeds United vs Everton",
+            "League_Name": "Premier League",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/17/image",
+            "Stream_Name": "PREMIER LEAGUE SERVER",
+            "Team_A": "Leeds United",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Everton",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "02/01/2027; 01:30:00 IST",
+            "End_Time": "02/01/2027; 04:30:00 IST",
+            "UTC_Start": "2027/01/01 20:00:00 +0000",
+            "UTC_End": "2027/01/01 23:00:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9750825224/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
+        },
+        {
+            "Id": "6",
+            "Category": "Hockey",
+            "Event_Name": "Chicago Blackhawks vs Boston Bruins",
+            "League_Name": "NHL",
+            "League_Logo": "https://api.sofascore.app/api/v1/unique-tournament/234/image",
+            "Stream_Name": "NHL SERVER",
+            "Team_A": "Chicago Blackhawks",
+            "Team_A_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Team_B": "Boston Bruins",
+            "Team_B_Logo": "https://i.ibb.co/1Yh8PdLH/1000459066.png",
+            "Start_Time": "02/01/2027; 01:30:00 IST",
+            "End_Time": "02/01/2027; 04:00:00 IST",
+            "UTC_Start": "2027/01/01 20:00:00 +0000",
+            "UTC_End": "2027/01/01 22:30:00 +0000",
+            "Link": "<iframe src=\"https://ivan-player.vercel.app/?play=https://stream-proxy.goalzen.site/proxy/php?url=https://chatgpt.hereisman.net/playlist/9735916008/load-playlist.m3u8|Referer=https://gooz.aapmains.net\" style=\"width: 100%; aspect-ratio: 16/9; border: none;\" allow=\"autoplay; encrypted-media; picture-in-picture; fullscreen\" allowfullscreen></iframe>"
         }
     ]
 }
